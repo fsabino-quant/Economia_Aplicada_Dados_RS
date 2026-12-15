@@ -1,0 +1,7 @@
+var_id,var_name,geo_id,year,value_original,value_numeric,unit,value,note,um_name,um_acronym
+4603,\Contabilidade Social\Série 2002 em diante\PIB\Total,4303103,2021,6458475.921,6458475.921,3,6458475.921,,mil Reais,R$ mil
+4577,\Contabilidade Social\Série 2002 em diante\PIB per capita,4303103,2021,48874.53,48874.53,8,48874.53,,Real,R$
+4587,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Total,4303103,2021,5219436.167,5219436.167,3,5219436.167,,mil Reais,R$ mil
+4581,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Agropecuária,4303103,2021,976.777,976.777,3,976.777,,mil Reais,R$ mil
+4583,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Indústria,4303103,2021,1448295.279,1448295.279,3,1448295.279,,mil Reais,R$ mil
+4947,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Serviços\Total,4303103,2021,3770164.111,3770164.111,3,3770164.111,,mil Reais,R$ mil

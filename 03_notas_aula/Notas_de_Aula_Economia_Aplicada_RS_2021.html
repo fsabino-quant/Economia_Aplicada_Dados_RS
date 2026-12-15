@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR">
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="quarto-1.8.26" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+
+
+<title>Economia Aplicada e Dados Econômicos (RS)</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+<!-- htmldependencies:E3FAD763 -->
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <div id="quarto-toc-target"></div>
+</div>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Economia Aplicada e Dados Econômicos (RS)</h1>
+<p class="subtitle lead">Diagnóstico municipal da estrutura produtiva — 2021</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+<nav id="TOC" role="doc-toc">
+    <h2 id="toc-title">Índice</h2>
+   
+  <ul>
+  <li><a href="#apresentação" id="toc-apresentação">Apresentação</a>
+  <ul>
+  <li><a href="#objetivos-de-aprendizagem" id="toc-objetivos-de-aprendizagem">Objetivos de aprendizagem</a></li>
+  </ul></li>
+  <li><a href="#dados-e-infraestrutura" id="toc-dados-e-infraestrutura">1. Dados e infraestrutura</a>
+  <ul>
+  <li><a href="#fonte-principal" id="toc-fonte-principal">1.1 Fonte principal</a></li>
+  <li><a href="#organização-do-projeto" id="toc-organização-do-projeto">1.2 Organização do projeto</a></li>
+  <li><a href="#validação-e-cobertura" id="toc-validação-e-cobertura">1.3 Validação e cobertura</a></li>
+  </ul></li>
+  <li><a href="#pib-e-vab" id="toc-pib-e-vab">2. PIB e VAB</a>
+  <ul>
+  <li><a href="#estrutura-setorial-agregada" id="toc-estrutura-setorial-agregada">2.1 Estrutura setorial agregada</a></li>
+  <li><a href="#concentração-territorial-do-pib" id="toc-concentração-territorial-do-pib">2.2 Concentração territorial do PIB</a></li>
+  </ul></li>
+  <li><a href="#concentração-territorial-do-pib-1" id="toc-concentração-territorial-do-pib-1">2.2 Concentração territorial do PIB</a>
+  <ul>
+  <li><a href="#participação-dos-maiores-municípios" id="toc-participação-dos-maiores-municípios">2.2.1 Participação dos maiores municípios</a></li>
+  <li><a href="#índice-herfindahl-hirschman-hhi" id="toc-índice-herfindahl-hirschman-hhi">2.2.2 Índice Herfindahl-Hirschman (HHI)</a></li>
+  <li><a href="#índice-de-gini" id="toc-índice-de-gini">2.2.3 Índice de Gini</a></li>
+  <li><a href="#comparação-e-interpretação-dos-resultados" id="toc-comparação-e-interpretação-dos-resultados">2.2.4 Comparação e interpretação dos resultados</a></li>
+  </ul></li>
+  <li><a href="#estrutura-produtiva-municipal" id="toc-estrutura-produtiva-municipal">3. Estrutura produtiva municipal</a></li>
+  <li><a href="#quociente-locacional-e-especialização-relativa" id="toc-quociente-locacional-e-especialização-relativa">4. Quociente Locacional e especialização relativa</a>
+  <ul>
+  <li><a href="#conceito" id="toc-conceito">4.1 Conceito</a></li>
+  <li><a href="#interpretação" id="toc-interpretação">4.2 Interpretação</a></li>
+  <li><a href="#resultados-exploratórios-de-2021" id="toc-resultados-exploratórios-de-2021">4.3 Resultados exploratórios de 2021</a></li>
+  </ul></li>
+  <li><a href="#concentração-e-diversificação-produtiva" id="toc-concentração-e-diversificação-produtiva">5. Concentração e diversificação produtiva</a>
+  <ul>
+  <li><a href="#índice-herfindahl-hirschman-hhi-1" id="toc-índice-herfindahl-hirschman-hhi-1">5.1 Índice Herfindahl-Hirschman (HHI)</a></li>
+  <li><a href="#entropia-de-shannon" id="toc-entropia-de-shannon">5.2 Entropia de Shannon</a></li>
+  <li><a href="#número-efetivo-de-setores" id="toc-número-efetivo-de-setores">5.3 Número efetivo de setores</a></li>
+  <li><a href="#resultados" id="toc-resultados">5.4 Resultados</a></li>
+  <li><a href="#relação-entre-concentração-e-diversificação-produtiva" id="toc-relação-entre-concentração-e-diversificação-produtiva">5.5 Relação entre concentração e diversificação produtiva</a></li>
+  <li><a href="#distribuição-da-diversidade-produtiva" id="toc-distribuição-da-diversidade-produtiva">5.6 Distribuição da diversidade produtiva</a></li>
+  <li><a href="#nota-sobre-os-indicadores" id="toc-nota-sobre-os-indicadores">Nota sobre os indicadores</a></li>
+  </ul></li>
+  <li><a href="#cartografia-econômica-e-mapas-interativos" id="toc-cartografia-econômica-e-mapas-interativos">6. Cartografia econômica e mapas interativos</a>
+  <ul>
+  <li><a href="#comunicação-para-público-não-especializado" id="toc-comunicação-para-público-não-especializado">6.1 Comunicação para público não especializado</a></li>
+  </ul></li>
+  <li><a href="#reprodutibilidade" id="toc-reprodutibilidade">7. Reprodutibilidade</a></li>
+  <li><a href="#algumas-limitações-e-próximos-passos" id="toc-algumas-limitações-e-próximos-passos">8. Algumas limitações e próximos passos</a></li>
+  <li><a href="#perguntas-para-discussão-em-aula" id="toc-perguntas-para-discussão-em-aula">9. Perguntas para discussão em aula</a>
+  <ul>
+  <li><a href="#por-que-um-município-pode-ter-ql-elevado-em-um-setor-e-ainda-assim-apresentar-pequeno-vab-absoluto" id="toc-por-que-um-município-pode-ter-ql-elevado-em-um-setor-e-ainda-assim-apresentar-pequeno-vab-absoluto">Por que um município pode ter QL elevado em um setor e, ainda assim, apresentar pequeno VAB absoluto?</a></li>
+  <li><a href="#qual-é-a-diferença-entre-especialização-relativa-e-diversificação" id="toc-qual-é-a-diferença-entre-especialização-relativa-e-diversificação">Qual é a diferença entre especialização relativa e diversificação?</a></li>
+  <li><a href="#por-que-hhi-e-entropia-tendem-a-apresentar-relação-negativa" id="toc-por-que-hhi-e-entropia-tendem-a-apresentar-relação-negativa">Por que HHI e entropia tendem a apresentar relação negativa?</a></li>
+  <li><a href="#um-município-com-entropia-elevada-é-necessariamente-mais-desenvolvido-que-informações-adicionais-seriam-necessárias" id="toc-um-município-com-entropia-elevada-é-necessariamente-mais-desenvolvido-que-informações-adicionais-seriam-necessárias">Um município com entropia elevada é necessariamente mais desenvolvido? Que informações adicionais seriam necessárias?</a></li>
+  <li><a href="#que-problemas-podem-surgir-ao-comparar-indicadores-municipais-ao-longo-do-tempo" id="toc-que-problemas-podem-surgir-ao-comparar-indicadores-municipais-ao-longo-do-tempo">5. Que problemas podem surgir ao comparar indicadores municipais ao longo do tempo?</a></li>
+  <li><a href="#como-a-disponibilidade-de-crédito-poderia-afetar-a-estrutura-produtiva-e-como-a-estrutura-produtiva-poderia-afetar-a-demanda-por-crédito" id="toc-como-a-disponibilidade-de-crédito-poderia-afetar-a-estrutura-produtiva-e-como-a-estrutura-produtiva-poderia-afetar-a-demanda-por-crédito">Como a disponibilidade de crédito poderia afetar a estrutura produtiva? E como a estrutura produtiva poderia afetar a demanda por crédito?</a></li>
+  <li><a href="#que-estratégia-empírica-seria-necessária-para-investigar-causalmente-essas-relações" id="toc-que-estratégia-empírica-seria-necessária-para-investigar-causalmente-essas-relações">Que estratégia empírica seria necessária para investigar causalmente essas relações?</a></li>
+  </ul></li>
+  <li><a href="#apêndice-painel-dinâmico-aplicação-à-relação-entre-crédito-e-produção" id="toc-apêndice-painel-dinâmico-aplicação-à-relação-entre-crédito-e-produção">Apêndice: Painel dinâmico: aplicação à relação entre crédito e produção</a></li>
+  <li><a href="#formulação-do-modelo" id="toc-formulação-do-modelo">1. Formulação do modelo</a></li>
+  <li><a href="#como-interpretar" id="toc-como-interpretar">2. Como interpretar?</a></li>
+  <li><a href="#por-que-é-chamado-de-dinâmico" id="toc-por-que-é-chamado-de-dinâmico">3. Por que é chamado de dinâmico?</a></li>
+  <li><a href="#um-cuidado-econométrico" id="toc-um-cuidado-econométrico">4. Um cuidado econométrico</a></li>
+  </ul>
+</nav>
+<p>ECONOMIA APLICADA E DADOS ECONÔMICOS (RS)</p>
+<p>Diagnóstico municipal da estrutura produtiva - 2021</p>
+<section id="apresentação" class="level1">
+<h1>Apresentação</h1>
+<p>Estas notas documentam um exercício de economia aplicada com dados municipais do Rio Grande do Sul. O objetivo é organizer os dados econômicos, construir indicadores regionais, produzir mapas e interpretar padrões territoriais com o R.</p>
+<p>O recorte empírico desta primeira versão é 2021, com cobertura dos 497 municípios gaúchos. Os resultados são exploratórios: descrevem a estrutura produtiva municipal e não identificam, por si só, relações causais.</p>
+<section id="objetivos-de-aprendizagem" class="level2">
+<h2>Objetivos de aprendizagem</h2>
+<p>Distinguir PIB e VAB.</p>
+<p>Organizar e validar dados municipais.</p>
+<p>Calcular participações setoriais e indicadores de concentração.</p>
+<p>Interpretar o Quociente Locacional.</p>
+<p>Calcular HHI e entropia de Shannon.</p>
+<p>Integrar dados econômicos e malhas geográficas.</p>
+<p>Construir mapas estáticos e interativos em R.</p>
+<p>Reconhecer limites de interpretação e comparabilidade.</p>
+</section>
+</section>
+<section id="dados-e-infraestrutura" class="level1">
+<h1>1. Dados e infraestrutura</h1>
+<section id="fonte-principal" class="level2">
+<h2>1.1 Fonte principal</h2>
+<p>Utilizamos o pacote dataRS para consultar indicadores disponibilizados para os municípios do Rio Grande do Sul. O catálogo consultado contém milhares de variáveis e metadados sobre fontes e unidades. Foram priorizados temas como Contabilidade Social, Agricultura, Emprego, Finanças Públicas, Instituições Financeiras, Comércio, Exportações, Demografia e Inovação.</p>
+<p>Para 2021, foram selecionados PIB municipal, PIB per capita, VAB total e VAB da agropecuária, indústria e serviços. A malha municipal foi obtida com o geobr, usando a divisão municipal de 2020. Os códigos municipais do IBGE permitiram integrar dados e geometrias.</p>
+</section>
+<section id="organização-do-projeto" class="level2">
+<h2>1.2 Organização do projeto</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Diretório</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>01_dados/raw/</td>
+<td>Dados brutos e arquivos originais</td>
+</tr>
+<tr class="even">
+<td>01_dados/processed/</td>
+<td>Bases tratadas e indicadores</td>
+</tr>
+<tr class="odd">
+<td>02_codigos/</td>
+<td>Scripts R reproduzíveis</td>
+</tr>
+<tr class="even">
+<td>03_notas_aula/</td>
+<td>Notas, documentação e resultados</td>
+</tr>
+<tr class="odd">
+<td>05_produtos/figuras/</td>
+<td>Mapas e gráficos</td>
+</tr>
+<tr class="even">
+<td>06_referencias/</td>
+<td>Catálogos, metadados e tabelas</td>
+</tr>
+</tbody>
+</table>
+<p>Os scripts usam here::here() para construir caminhos relativos ao projeto, reduzindo a dependência do diretório de trabalho manual.</p>
+</section>
+<section id="validação-e-cobertura" class="level2">
+<h2>1.3 Validação e cobertura</h2>
+<p>A base contém 497 municípios, com códigos municipais únicos. A integração entre dados e malha foi validada. Não há municípios sem correspondência. O PIB total estava disponível até 2023, mas os componentes setoriais do VAB utilizados nesta análise estavam disponíveis até 2021. Adotou-se 2021 como ano nesta análise.</p>
+</section>
+</section>
+<section id="pib-e-vab" class="level1">
+<h1>2. PIB e VAB</h1>
+<p>O PIB mede o valor dos bens e serviços finais produzidos em um território durante um período. Pela ótica da produção, pode ser relacionado ao VAB dos setores mais os impostos líquidos de subsídios sobre produtos.</p>
+<p>O VAB mede o valor adicionado ao processo produtivo: valor da produção menos consumo intermediário. É útil para analisar a composição setorial.</p>
+<p>VAB municipal = VAB agropecuário + VAB industrial + VAB de serviços.</p>
+<p>A soma dos três componentes apresentou diferenças residuais em relação ao VAB total, compatíveis com arredondamentos.</p>
+<section id="estrutura-setorial-agregada" class="level2">
+<h2>2.1 Estrutura setorial agregada</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Setor</th>
+<th>Participação na soma dos VABs municipais</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Agropecuária</td>
+<td>14,9%</td>
+</tr>
+<tr class="even">
+<td>Indústria</td>
+<td>24,1%</td>
+</tr>
+<tr class="odd">
+<td>Serviços</td>
+<td>60,9%</td>
+</tr>
+</tbody>
+</table>
+<p>Essas participações foram calculadas sobre a soma dos VABs municipais disponíveis.</p>
+</section>
+<section id="concentração-territorial-do-pib" class="level2">
+<h2>2.2 Concentração territorial do PIB</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Medida</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Maior município</td>
+<td>14,0%</td>
+</tr>
+<tr class="even">
+<td>5 maiores</td>
+<td>27,8%</td>
+</tr>
+<tr class="odd">
+<td>10 maiores</td>
+<td>37,2%</td>
+</tr>
+<tr class="even">
+<td>20 maiores</td>
+<td>49,1%</td>
+</tr>
+<tr class="odd">
+<td>50 maiores</td>
+<td>66,0%</td>
+</tr>
+<tr class="even">
+<td>HHI municipal (0-10.000)</td>
+<td>299,39</td>
+</tr>
+<tr class="odd">
+<td>Gini da distribuição municipal</td>
+<td>0,748</td>
+</tr>
+</tbody>
+</table>
+<p>O Gini mede desigualdade na distribuição territorial do PIB entre municípios, não a desigualdade de renda entre pessoas. O HHI aplicado a municípios não deve ser interpretado automaticamente com limiares usados em análises de concentração de mercado entre empresas.</p>
+</section>
+</section>
+<section id="concentração-territorial-do-pib-1" class="level1">
+<h1>2.2 Concentração territorial do PIB</h1>
+<p>A concentração territorial do PIB permite analisar como a atividade econômica está distribuída entre os municípios. Uma economia pode apresentar um PIB estadual elevado, mas ter a sua produção concentrada em poucos centros urbanos e industriais. Para investigar essa distribuição, utilizamos três medidas complementares: a participação acumulada dos maiores municípios, o Índice Herfindahl-Hirschman (HHI) e o Índice de Gini.</p>
+<section id="participação-dos-maiores-municípios" class="level2">
+<h2>2.2.1 Participação dos maiores municípios</h2>
+<p>A participação de cada município no PIB total é calculada por:</p>
+<p><span class="math display">\[sᵢ = [PIBᵢ / \sum_j^N PIBⱼ] × 100\]</span>,</p>
+<p>onde o PIBᵢ representa o PIB do município i, e N corresponde ao número de municípios considerados.</p>
+<p>Depois, ordenamos os municípios do maior para o menor PIB e calculamos a participação acumulada dos maiores:</p>
+<p><span class="math display">\[Sₖ = \sum_i^k s_i\]</span></p>
+<p>Em que <span class="math inline">\(Sₖ\)</span> representa a participação conjunta dos k maiores municípios.</p>
+<p>Exemplo: considere uma economia hipotética com cinco municípios:</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Município</th>
+<th>PIB (R$ bilhões)</th>
+<th>Participação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>50</td>
+<td>50%</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>20</td>
+<td>20%</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>15</td>
+<td>15%</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>10</td>
+<td>10%</td>
+</tr>
+<tr class="odd">
+<td>E</td>
+<td>5</td>
+<td>5%</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td>100</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table>
+<p>Os dois maiores municípios concentram:</p>
+<p><span class="math display">\[S_2 = 50% + 20% = 70%\]</span></p>
+<p>Portanto, 70% da produção econômica está concentrada em apenas dois dos cinco municípios.</p>
+<p>Resultados para o Rio Grande do Sul (2021):</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Medida</th>
+<th>Participação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Maior município</td>
+<td>14,0%</td>
+</tr>
+<tr class="even">
+<td>Cinco maiores</td>
+<td>27,8%</td>
+</tr>
+<tr class="odd">
+<td>Dez maiores</td>
+<td>37,2%</td>
+</tr>
+<tr class="even">
+<td>Vinte maiores</td>
+<td>49,1%</td>
+</tr>
+<tr class="odd">
+<td>Cinquenta maiores</td>
+<td>66,0%</td>
+</tr>
+</tbody>
+</table>
+<p>Os resultados mostram que os cinquenta maiores municípios concentram 66% do PIB municipal somado, enquanto os dez maiores respondem por 37,2%.</p>
+</section>
+<section id="índice-herfindahl-hirschman-hhi" class="level2">
+<h2>2.2.2 Índice Herfindahl-Hirschman (HHI)</h2>
+<p>O Índice Herfindahl-Hirschman (HHI) é uma medida de concentração construída a partir da soma dos quadrados das participações de cada unidade na distribuição analisada. Originalmente muito utilizado em estudos de concentração de mercado, também pode ser aplicado para analisar a concentração territorial da produção econômica.</p>
+<p>Sua fórmula é:</p>
+<p><span class="math display">\[HHI = \sum_i^n s_i^2\]</span></p>
+<p>Em que N é o número de municípios e sᵢ é a participação percentual do município i no PIB total.</p>
+<p>A elevação das participações ao quadrado faz com que municípios com participações maiores tenham peso desproporcionalmente maior no indicador. Assim, o HHI é especialmente sensível à presença de municípios que concentram parcelas elevadas da produção.</p>
+<p>Exemplo numérico, utilizando os cinco municípios hipotéticos:</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Município</th>
+<th>Participação</th>
+<th>Participação ao quadrado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>50%</td>
+<td>2.500</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>20%</td>
+<td>400</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>15%</td>
+<td>225</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>10%</td>
+<td>100</td>
+</tr>
+<tr class="odd">
+<td>E</td>
+<td>5%</td>
+<td>25</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td>100%</td>
+<td>3.250</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math display">\[HHI = 50² + 20² + 15² + 10² + 5² = 3.250\]</span></p>
+<p>Quanto maior o HHI, maior a concentração. Em uma distribuição perfeitamente igual entre N municípios, o índice seria 10.000/N. No caso de concentração total em um único município, seria 10.000.</p>
+<p>Resultado para o Rio Grande do Sul (2021):</p>
+<p><span class="math display">\[HHI = 299,39\]</span></p>
+<p>Esse resultado sintetiza a concentração do PIB entre os 497 municípios gaúchos. Os limites de classificação utilizados em estudos de concentração de mercado não devem ser automaticamente aplicados à distribuição territorial. Neste trabalho, o HHI é utilizado como medida descritiva.</p>
+</section>
+<section id="índice-de-gini" class="level2">
+<h2>2.2.3 Índice de Gini</h2>
+<p>O Índice de Gini é uma medida de desigualdade que permite avaliar o quanto uma variável está distribuída de maneira desigual entre diferentes unidades. Embora seja bastante conhecido por sua aplicação na mensuração da desigualdade de renda entre indivíduos, também pode ser utilizado para analisar a distribuição de outras variáveis, como o PIB entre os municípios. Neste estudo, o Gini mede a desigualdade na distribuição da produção econômica municipal.</p>
+<p>O índice varia entre 0 e 1:</p>
+<p>Gini igual a 0: distribuição perfeitamente igual. Todos os municípios apresentam o mesmo PIB.</p>
+<p>Gini próximo de 1: distribuição extremamente desigual. Uma parcela muito pequena dos municípios concentra praticamente toda a produção.</p>
+<p>Uma forma de calcular o índice é ordenar os municípios em ordem crescente de PIB e aplicar:</p>
+<p><span class="math display">\[G = [2 \sum_i^N (i · yᵢ)] / [N \sum_i^N yᵢ] − (N + 1)/N\]</span></p>
+<p>Em que N representa o número de municípios; yᵢ representa o PIB do município na posição i, após a ordenação crescente; e i representa sua posição na distribuição.</p>
+<p>Exemplo numérico: considere três municípios com os seguintes valores de PIB:</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Município</th>
+<th>PIB</th>
+<th>Posição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>10</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>20</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>70</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td>100</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Aplicando a fórmula:</p>
+<p><span class="math inline">\(G = {2[(1 × 10) + (2 × 20) + (3 × 70)] / (3 × 100)} − (3 + 1)/3\)</span></p>
+<p><span class="math inline">\(G = 520/300 − 4/3 = 1,7333 − 1,3333 = 0,40\)</span></p>
+<p>O resultado indica desigualdade na distribuição do PIB entre os três municípios. O município C concentra 70% da produção, enquanto os municípios A e B respondem juntos por apenas 30%.</p>
+<p>Resultado para o Rio Grande do Sul (2021):</p>
+<p><span class="math display">\[G = 0,748\]</span></p>
+<p>Esse resultado indica uma distribuição bastante desigual da produção econômica entre os municípios gaúchos. Note que estamos medindo a desigualdade territorial da produção, e não a desigualdade de renda entre os habitantes. Um município com PIB elevado não necessariamente apresenta renda per capita elevada ou distribuição de renda mais igualitária.</p>
+</section>
+<section id="comparação-e-interpretação-dos-resultados" class="level2">
+<h2>2.2.4 Comparação e interpretação dos resultados</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Indicador</th>
+<th>O que mede?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Participação acumulada</td>
+<td>Quanto do PIB está concentrado nos maiores municípios.</td>
+</tr>
+<tr class="even">
+<td>HHI</td>
+<td>Concentração da distribuição, atribuindo maior peso às participações elevadas.</td>
+</tr>
+<tr class="odd">
+<td>Gini</td>
+<td>Desigualdade da distribuição do PIB entre todos os municípios.</td>
+</tr>
+</tbody>
+</table>
+<p>Em conjunto, os resultados indicam uma concentração territorial expressiva da produção econômica no Rio Grande do Sul. Em 2021, os dez maiores municípios concentravam 37,2% do PIB municipal somado, enquanto os cinquenta maiores respondiam por 66,0%. O HHI foi de 299,39 e o Gini, de 0,748.</p>
+<p>Essas medidas descrevem diferentes aspectos da distribuição territorial da atividade econômica. Entretanto, não permitem, isoladamente, identificar as causas dessa concentração nem avaliar o bem-estar da população.</p>
+<p>Ressalva metodológica: os cálculos foram realizados com os valores de PIB dos 497 municípios disponíveis no DataRS. A comparação da soma municipal com o agregado estadual oficial é uma etapa necessária de validação. Os resultados devem ser interpretados como medidas da distribuição do PIB municipal disponível na base.</p>
+</section>
+</section>
+<section id="estrutura-produtiva-municipal" class="level1">
+<h1>3. Estrutura produtiva municipal</h1>
+<p>A participação do setor i no município j é <span class="math display">\[s_{ij} = VAB_{ij} / VAB_j\]</span>. O setor predominante é aquele com maior participação no VAB local.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Setor predominante</th>
+<th>Municípios</th>
+<th>Participação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Serviços</td>
+<td>246</td>
+<td>49,5%</td>
+</tr>
+<tr class="even">
+<td>Agropecuária</td>
+<td>214</td>
+<td>43,1%</td>
+</tr>
+<tr class="odd">
+<td>Indústria</td>
+<td>37</td>
+<td>7,4%</td>
+</tr>
+</tbody>
+</table>
+<p>Predominância não significa exclusividade: os demais setores continuam fazendo parte da economia municipal.</p>
+</section>
+<section id="quociente-locacional-e-especialização-relativa" class="level1">
+<h1>4. Quociente Locacional e especialização relativa</h1>
+<section id="conceito" class="level2">
+<h2>4.1 Conceito</h2>
+<p>O QL compara a participação de um setor na economia municipal com a participação desse mesmo setor na economia de referência.</p>
+<p><span class="math display">\[QL_{ij} = (VAB_{ij} / VAB_{j}) / (VAB_{i,RS} / VAB_{RS})\]</span></p>
+<p>Exemplo: se a agropecuária representa 30% do VAB municipal e 15% da referência estadual, QL = 0,30 / 0,15 = 2. A participação local é duas vezes a participação da referência.</p>
+</section>
+<section id="interpretação" class="level2">
+<h2>4.2 Interpretação</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>QL</th>
+<th>Interpretação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Menor que 1</td>
+<td>Participação local inferior à referência</td>
+</tr>
+<tr class="even">
+<td>Igual a 1</td>
+<td>Mesma participação relativa</td>
+</tr>
+<tr class="odd">
+<td>Maior que 1</td>
+<td>Especialização relativa</td>
+</tr>
+<tr class="even">
+<td>Maior que 2</td>
+<td>Participação local superior ao dobro da referência</td>
+</tr>
+</tbody>
+</table>
+<p>O limite 2 é uma convenção descritiva adotada no exercício, não uma fronteira universal. QL não mede diretamente produtividade, competitividade, eficiência, qualidade do emprego ou volume absoluto.</p>
+</section>
+<section id="resultados-exploratórios-de-2021" class="level2">
+<h2>4.3 Resultados exploratórios de 2021</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Setor</th>
+<th>Municípios com QL &gt; 1</th>
+<th>Municípios com QL &gt; 2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Agropecuária</td>
+<td>397</td>
+<td>333</td>
+</tr>
+<tr class="even">
+<td>Indústria</td>
+<td>111</td>
+<td>29</td>
+</tr>
+<tr class="odd">
+<td>Serviços</td>
+<td>75</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Entre os maiores QLs aparecem Jari, Pedras Altas e Maçambará na agropecuária; Candiota, Aratiba e Triunfo na indústria; Porto Alegre, Imbé e Arroio do Sal em serviços. Os rankings representam especialização relativa, não tamanho econômico.</p>
+</section>
+</section>
+<section id="concentração-e-diversificação-produtiva" class="level1">
+<h1>5. Concentração e diversificação produtiva</h1>
+<p>A diversificação foi analisada inicialmente com três grandes setores. As participações foram recalculadas usando a soma dos três componentes como denominador, de modo que somassem 1.</p>
+<section id="índice-herfindahl-hirschman-hhi-1" class="level2">
+<h2>5.1 Índice Herfindahl-Hirschman (HHI)</h2>
+<p><span class="math display">\[HHI_j = \sum_i s_{ij}^2\]</span></p>
+<p>Com três setores, o HHI varia de 1/3 (participações iguais) a 1 (atividade concentrada em um setor). Quanto maior, maior a concentração.</p>
+</section>
+<section id="entropia-de-shannon" class="level2">
+<h2>5.2 Entropia de Shannon</h2>
+<p><span class="math inline">\(H_j = - \sum_i [s_{ij} × ln(s_{ij})]\)</span></p>
+<p><span class="math inline">\(H normalizada_j = H_j / ln(3)\)</span></p>
+<p>A entropia normalizada varia de 0 a 1. Próximo de 0 indica concentração; próximo de 1 indica participações mais equilibradas entre os três setores.</p>
+</section>
+<section id="número-efetivo-de-setores" class="level2">
+<h2>5.3 Número efetivo de setores</h2>
+<p><span class="math inline">\(N efetivo_j = exp(H_j)\)</span></p>
+<p>É uma tradução intuitiva da entropia: quantos setores com participações iguais produziriam a mesma entropia observada. Com três setores, varia de 1 a 3.</p>
+</section>
+<section id="resultados" class="level2">
+<h2>5.4 Resultados</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Indicador</th>
+<th>Média municipal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>HHI</td>
+<td>0,479</td>
+</tr>
+<tr class="even">
+<td>Entropia normalizada</td>
+<td>0,767</td>
+</tr>
+<tr class="odd">
+<td>Número efetivo de setores (entropia)</td>
+<td>2,34</td>
+</tr>
+</tbody>
+</table>
+<p>A distribuição da entropia concentrou-se principalmente entre 0,7 e 0,9. Entre os municípios com maior entropia apareceram Westfália, Alto Feliz e São José do Inhacorá. Entre os mais concentrados apareceram Porto Alegre, Imbé, Arroio do Sal, Tramandaí e Candiota.</p>
+<p>Porto Alegre ilustra a concentração em serviços: o popup apresentou aproximadamente 0,1% de agropecuária, 9,5% de indústria e 90,5% de serviços; HHI de 0,827; entropia normalizada de 0,29; e 1,37 setores efetivos.</p>
+</section>
+<section id="relação-entre-concentração-e-diversificação-produtiva" class="level2">
+<h2>5.5 Relação entre concentração e diversificação produtiva</h2>
+<p>A Figura 5 apresenta a relação entre o Índice Herfindahl-Hirschman (HHI) e a entropia normalizada dos 497 municípios do Rio Grande do Sul em 2021. Cada ponto representa um município. O eixo horizontal apresenta o HHI, medida de concentração setorial, enquanto o eixo vertical apresenta a entropia normalizada, medida de diversidade das participações entre agropecuária, indústria e serviços.</p>
+<p>Observa-se uma associação negativa: municípios com maior concentração setorial tendem a apresentar menor entropia normalizada e, portanto, menor equilíbrio entre as participações dos três setores. A linha azul representa a tendência linear da relação entre os indicadores.</p>
+<p>HHI e entropia são calculados a partir das mesmas participações setoriais e, por construção, tendem a variar em sentidos opostos. Assim, o gráfico é uma representação descritiva da relação entre duas medidas de concentração/diversificação, não uma evidência de causalidade nem uma regressão explicativa de um fenômeno independente.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="../05_produtos/figuras/hhi_entropia_rs_2021.png" class="img-fluid" /></p>
+<figcaption>Figura 5 — Relação entre concentração e diversificação produtiva nos municípios do Rio Grande do Sul (2021).</figcaption>
+</figure>
+</div>
+</section>
+<section id="distribuição-da-diversidade-produtiva" class="level2">
+<h2>5.6 Distribuição da diversidade produtiva</h2>
+<p>A Figura 6 apresenta a distribuição da entropia de Shannon normalizada entre os 497 municípios gaúchos em 2021. O eixo horizontal representa os valores da entropia normalizada, que variam de 0 a 1, e o eixo vertical indica o número de municípios em cada intervalo.</p>
+<p>A distribuição concentra-se principalmente entre 0,7 e 0,9. Isso indica que boa parte dos municípios apresenta participações relativamente equilibradas entre os três grandes setores considerados. Há, contudo, municípios com valores mais baixos, nos quais a estrutura produtiva é mais concentrada em um setor, e outros com valores próximos de 1, nos quais as participações setoriais são mais equilibradas.</p>
+<p>O histograma complementa a média municipal da entropia normalizada, igual a 0,767, pois permite observar a dispersão dos resultados e a frequência de municípios em diferentes níveis de diversidade produtiva.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="../05_produtos/figuras/distribuicao_entropia_rs_2021.png" class="img-fluid" /></p>
+<figcaption>Figura 6 — Distribuição da diversidade produtiva dos municípios do Rio Grande do Sul (2021).</figcaption>
+</figure>
+</div>
+</section>
+<section id="nota-sobre-os-indicadores" class="level2">
+<h2>Nota sobre os indicadores</h2>
+<p>A análise considera apenas três grandes setores: agropecuária, indústria e serviços. Portanto, os indicadores medem a diversificação entre esses setores agregados, e não a diversidade de atividades econômicas dentro de cada setor. Uma estrutura equilibrada entre os três setores não implica, necessariamente, maior produtividade, renda ou resiliência econômica.</p>
+</section>
+</section>
+<section id="cartografia-econômica-e-mapas-interativos" class="level1">
+<h1>6. Cartografia econômica e mapas interativos</h1>
+<p>A malha municipal foi integrada pelo código IBGE e transformada para EPSG:4326 (sistema de referência de coordenadas geográficas). A validação indicou 497 municípios integrados, sem valores ausentes nos indicadores cartografados.</p>
+<p>Foram produzidos mapas do setor predominante, mapas de QL por setor, mapa comparativo e mapa interativo da entropia. No mapa de QL, a escala foi centrada em QL = 1 e transformada em log2, tornando comparáveis os valores.</p>
+<p>No mapa interativo, o usuário passa o mouse para ver o município e clica para consultar VAB total, participações setoriais, setor predominante, HHI, entropia e número efetivo de setores. O mapa utiliza tiles (ladrilhos) do Esri WorldStreetMap; a camada de fundo depende de internet e da disponibilidade do serviço.</p>
+<section id="comunicação-para-público-não-especializado" class="level2">
+<h2>6.1 Comunicação para público não especializado</h2>
+<p>Especialização relativa: o setor tem peso proporcionalmente maior no município do que na referência.</p>
+<p>Diversificação: a produção está distribuída de maneira mais equilibrada entre os setores considerados.</p>
+<p>Concentração: uma parcela maior do VAB está associada a um dos setores.</p>
+<p>Não se deve afirmar que um município mais diversificado é necessariamente mais desenvolvido, produtivo ou inovador. Essas dimensões exigem indicadores adicionais.</p>
+</section>
+</section>
+<section id="reprodutibilidade" class="level1">
+<h1>7. Reprodutibilidade</h1>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Script</th>
+<th>Finalidade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>00_setup.R</td>
+<td>Configuração inicial</td>
+</tr>
+<tr class="even">
+<td>01_inventario_fontes.R</td>
+<td>Inventário de fontes</td>
+</tr>
+<tr class="odd">
+<td>15_mapa_estrutura_produtiva.R</td>
+<td>Mapa da estrutura produtiva</td>
+</tr>
+<tr class="even">
+<td>16_quociente_locacional.R</td>
+<td>Cálculo do QL</td>
+</tr>
+<tr class="odd">
+<td>17_mapas_quociente_locacional.R</td>
+<td>Mapas de especialização</td>
+</tr>
+<tr class="even">
+<td>18_diversificacao_produtiva.R</td>
+<td>HHI, entropia e rankings</td>
+</tr>
+<tr class="odd">
+<td>19_mapa_interativo_diversificacao.R</td>
+<td>Mapa interativo</td>
+</tr>
+</tbody>
+</table>
+<p>As bases principais incluem PIB e VAB municipal de 2021, QL municipal, indicadores de diversificação e o HTML do mapa interativo. Os arquivos RDS preservam objetos R; os CSV facilitam inspeção e intercâmbio.</p>
+</section>
+<section id="algumas-limitações-e-próximos-passos" class="level1">
+<h1>8. Algumas limitações e próximos passos</h1>
+<p>A análise setorial completa utiliza 2021; não representa uma fotografia atualizada.</p>
+<p>Os indicadores de diversificação usam apenas três grandes setores.</p>
+<p>QL, HHI e entropia são indicadores descritivos; não demonstram causalidade.</p>
+<p>Diversificação não equivale automaticamente a produtividade, renda, inovação ou bem-estar.</p>
+<p>Próximos passos: validar agregados estaduais; explorar atividades mais desagregadas; incorporar emprego, remuneração e produtividade; estudar evolução temporal quando houver séries comparáveis; investigar relações entre estrutura produtiva, crédito e investimento; e avaliar estratégias de identificação antes de conclusões causais.</p>
+</section>
+<section id="perguntas-para-discussão-em-aula" class="level1">
+<h1>9. Perguntas para discussão em aula</h1>
+<ol type="1">
+<li>Por que um município pode ter QL elevado em um setor e, ainda assim, apresentar pequeno VAB absoluto?</li>
+</ol>
+<p>Qual é a diferença entre especialização relativa e diversificação?</p>
+<p>Por que HHI e entropia tendem a apresentar relação negativa?</p>
+<p>Um município com entropia elevada é necessariamente mais desenvolvido? Que informações adicionais seriam necessárias?</p>
+<p>Que problemas podem surgir ao comparar indicadores municipais ao longo do tempo?</p>
+<p>Como a disponibilidade de crédito poderia afetar a estrutura produtiva? E como a estrutura produtiva poderia afetar a demanda por crédito?</p>
+<p>Que estratégia empírica seria necessária para investigar causalmente essas relações?</p>
+<p>Síntese: o exercício mostra como transformar dados públicos municipais em indicadores e visualizações úteis para a análise regional. O principal resultado não é um ranking isolado, mas a construção de uma infraestrutura reproduzível para formular perguntas econômicas, testar hipóteses e avançar para análises mais detalhadas.</p>
+<p>GABARITO</p>
+<p>As respostas não são únicas.</p>
+<section id="por-que-um-município-pode-ter-ql-elevado-em-um-setor-e-ainda-assim-apresentar-pequeno-vab-absoluto" class="level2">
+<h2>Por que um município pode ter QL elevado em um setor e, ainda assim, apresentar pequeno VAB absoluto?</h2>
+<p>Porque o Quociente Locacional mede especialização relativa, e não o tamanho absoluto da atividade econômica. Ele compara a participação de determinado setor no VAB municipal com a participação do mesmo setor na economia de referência.</p>
+<p>Exemplo: suponha que a agropecuária represente 10% do VAB da economia de referência. No município A, o VAB total é de R$ 100 milhões e o VAB agropecuário é de R$ 40 milhões. Sua participação agropecuária é 40%, portanto:</p>
+<p><span class="math display">\[QL_A = 0,40 / 0,10 = 4.\]</span></p>
+<p>No município B, o VAB total é de R$ 10 bilhões e o VAB agropecuário é de R$ 1 bilhão. Sua participação agropecuária é 10%, portanto <span class="math inline">\(QL_B = 0,10 / 0,10 = 1\)</span>.</p>
+<p>O município A tem QL maior, mas seu VAB agropecuário absoluto (R$ 40 milhões) é muito menor que o do município B (R$ 1 bilhão). Assim, um município pode ser relativamente especializado em um setor sem apresentar grande volume absoluto de produção.</p>
+</section>
+<section id="qual-é-a-diferença-entre-especialização-relativa-e-diversificação" class="level2">
+<h2>Qual é a diferença entre especialização relativa e diversificação?</h2>
+<p>Especialização relativa indica se a participação de um setor no município é maior ou menor do que a participação desse setor na economia de referência. É medida pelo Quociente Locacional (QL).</p>
+<p>Diversificação indica como o VAB municipal está distribuído entre diferentes setores. Neste estudo, consideramos três grandes setores: agropecuária, indústria e serviços. HHI e entropia são medidas utilizadas para caracterizar essa distribuição.</p>
+<p>Exemplo: um município com 80% do VAB na agropecuária, 10% na indústria e 10% nos serviços apresenta concentração setorial. Outro município com participações de aproximadamente 33,3% em cada setor apresenta estrutura mais equilibrada.</p>
+<p>O primeiro pode apresentar QL elevado na agropecuária; o segundo tende a apresentar maior diversificação. Especialização e diversificação, portanto, respondem a perguntas diferentes e não são conceitos equivalentes.</p>
+</section>
+<section id="por-que-hhi-e-entropia-tendem-a-apresentar-relação-negativa" class="level2">
+<h2>Por que HHI e entropia tendem a apresentar relação negativa?</h2>
+<p>Porque ambos são calculados a partir das mesmas participações setoriais, mas reagem de maneira oposta à concentração. O HHI aumenta quando as participações ficam mais concentradas; a entropia aumenta quando ficam mais equilibradas.</p>
+<p><span class="math inline">\(HHI = \sum s_i^2\)</span></p>
+<p><span class="math inline">\(H = −\sum s_i ln(s_i)\)</span></p>
+<p>Exemplo: com participações iguais de 33,3% em cada setor, o HHI é aproximadamente 0,333 e a entropia normalizada é 1. Com participações de 1%, 9% e 90%, o HHI é aproximadamente 0,818 e a entropia normalizada é aproximadamente 0,326.</p>
+<p>A relação negativa é esperada pela própria construção matemática dos indicadores. Portanto, não deve ser interpretada como evidência de causalidade ou como uma descoberta empírica independente.</p>
+</section>
+<section id="um-município-com-entropia-elevada-é-necessariamente-mais-desenvolvido-que-informações-adicionais-seriam-necessárias" class="level2">
+<h2>Um município com entropia elevada é necessariamente mais desenvolvido? Que informações adicionais seriam necessárias?</h2>
+<p>Não. Entropia elevada indica que o VAB está distribuído de maneira relativamente equilibrada entre agropecuária, indústria e serviços. Não significa, por si só, maior desenvolvimento econômico.</p>
+<p>Um município pode ter participações setoriais equilibradas e, ainda assim, apresentar baixa produtividade, renda reduzida, poucos empregos formais, baixo investimento ou infraestrutura precária.</p>
+<p>Para avaliar o desenvolvimento, seria necessário incorporar outras dimensões, por exemplo:</p>
+<p>Produção: PIB per capita e VAB por trabalhador;</p>
+<p>Produtividade: valor adicionado por trabalhador;</p>
+<p>Mercado de trabalho: emprego formal e remuneração média;</p>
+<p>Renda: renda domiciliar per capita;</p>
+<p>Investimento: formação de capital e investimentos produtivos;</p>
+<p>Crédito: saldo de crédito, operações e crédito por habitante;</p>
+<p>Educação: escolaridade e qualificação profissional;</p>
+<p>Finanças públicas: receita, investimento público e capacidade fiscal.</p>
+<p>Também é importante observar a composição interna dos setores. Dois municípios podem ter entropia semelhante, mas atividades econômicas muito diferentes. Diversificação é uma característica da estrutura produtiva, não uma medida completa de desenvolvimento.</p>
+</section>
+<section id="que-problemas-podem-surgir-ao-comparar-indicadores-municipais-ao-longo-do-tempo" class="level2">
+<h2>5. Que problemas podem surgir ao comparar indicadores municipais ao longo do tempo?</h2>
+<p>A comparação temporal exige verificar se os dados são metodologicamente e geograficamente comparáveis. Diferenças entre anos podem refletir mudanças econômicas reais, mas também alterações na produção dos dados.</p>
+<p>Mudanças metodológicas nos critérios de cálculo do PIB e do VAB;</p>
+<p>Inflação: valores monetários precisam ser deflacionados para comparações reais;</p>
+<p>Mudanças nos limites municipais ou nos códigos geográficos;</p>
+<p>Revisões estatísticas dos valores históricos;</p>
+<p>Alterações nas classificações setoriais e na cobertura das fontes;</p>
+<p>Quebras de séries decorrentes de mudanças nas fontes ou nos procedimentos;</p>
+<p>Choques temporários que podem ser confundidos com mudanças estruturais.</p>
+<p>No projeto, há uma limitação concreta: os dados de VAB setorial disponíveis para os 497 municípios chegam até 2021, enquanto a série de PIB total alcança anos posteriores. Não se deve misturar essas séries como se tivessem a mesma cobertura temporal.</p>
+<p>Antes de construir séries históricas, é necessário verificar consistência metodológica, cobertura geográfica, classificações e comparabilidade dos dados.</p>
+</section>
+<section id="como-a-disponibilidade-de-crédito-poderia-afetar-a-estrutura-produtiva-e-como-a-estrutura-produtiva-poderia-afetar-a-demanda-por-crédito" class="level2">
+<h2>Como a disponibilidade de crédito poderia afetar a estrutura produtiva? E como a estrutura produtiva poderia afetar a demanda por crédito?</h2>
+<p>A relação pode ocorrer nos dois sentidos. Primeiro, o crédito pode financiar máquinas, equipamentos, instalações, capital de giro e expansão da capacidade produtiva. Isso pode favorecer aumento da produção, emprego, investimento e produtividade.</p>
+<p>Segundo, a estrutura produtiva influencia as necessidades de financiamento. Um município agrícola pode demandar crédito para custeio da safra, máquinas e armazenagem; um município industrial pode demandar financiamento de longo prazo para equipamentos e instalações; municípios com forte presença de serviços podem demandar capital de giro e financiamento para expansão comercial.</p>
+<p>Pode surgir um processo cumulativo: municípios com estrutura produtiva mais desenvolvida podem atrair mais crédito, enquanto o crédito pode facilitar novos investimentos e ampliar a atividade econômica.</p>
+<p>Entretanto, a disponibilidade de crédito não garante expansão produtiva. Taxas de juros, garantias, risco, infraestrutura, qualificação da mão de obra e expectativas empresariais também influenciam os resultados. Crédito e estrutura produtiva podem, portanto, apresentar relação bidirecional.</p>
+</section>
+<section id="que-estratégia-empírica-seria-necessária-para-investigar-causalmente-essas-relações" class="level2">
+<h2>Que estratégia empírica seria necessária para investigar causalmente essas relações?</h2>
+<p>Uma correlação entre crédito e VAB municipal não é suficiente para identificar causalidade. O problema central é a endogeneidade: municípios com maior atividade econômica podem demandar e receber mais crédito, mas o crédito também pode estimular a atividade econômica. As duas variáveis podem ser determinadas simultaneamente.</p>
+<p>Uma primeira etapa seria construir um painel municipal, com observações de vários municípios ao longo do tempo, contendo crédito, VAB total e setorial, estrutura produtiva, emprego, produtividade, investimento e variáveis de controle, como população, escolaridade, infraestrutura e arrecadação.</p>
+<p>Um modelo inicial com efeitos fixos poderia ser:</p>
+<p>ln(VABᵢₜ) = αᵢ + λₜ + <span class="math inline">\(\beta\)</span> ln(Créditoᵢₜ) + γ′Xᵢₜ + εᵢₜ</p>
+<p>Nessa expressão, αᵢ representa efeitos fixos municipais; λₜ, efeitos fixos de tempo; Xᵢₜ, variáveis de controle; e εᵢₜ, o termo de erro. Como as variáveis estão em logaritmos, <span class="math inline">\(\beta\)</span> pode ser interpretado como uma elasticidade, sob as condições do modelo.</p>
+<p>Entretanto, efeitos fixos não eliminam necessariamente a endogeneidade. Para avançar na identificação causal, seria necessário explorar uma fonte plausivelmente exógena de variação no crédito.</p>
+<p>Variáveis instrumentais: identificar uma variável que afete a oferta de crédito, mas não afete diretamente a produção por outros canais;</p>
+<p>Diferenças em diferenças: explorar uma política ou programa de crédito que afete alguns municípios mais do que outros, verificando as hipóteses do método;</p>
+<p>Estudo de evento: analisar a trajetória dos indicadores antes e depois de uma mudança na oferta de crédito;</p>
+<p>Painel dinâmico: considerar persistência temporal, com atenção à identificação e à validade dos instrumentos.</p>
+<p>Também seria possível estimar modelos complementares: um em que o crédito explica a produção e outro em que a produção explica o crédito. Defasagens podem ajudar a estudar a dinâmica temporal, mas não resolvem automaticamente a endogeneidade.</p>
+</section>
+</section>
+<section id="apêndice-painel-dinâmico-aplicação-à-relação-entre-crédito-e-produção" class="level1">
+<h1>Apêndice: Painel dinâmico: aplicação à relação entre crédito e produção</h1>
+<p>Um painel dinâmico utiliza dados de vários municípios ao longo do tempo e inclui, entre as variáveis explicativas, o valor passado da própria variável que queremos explicar. A ideia é reconhecer que a atividade econômica apresenta persistência: o VAB de um município hoje depende, em parte, do VAB que ele apresentou no período anterior.</p>
+</section>
+<section id="formulação-do-modelo" class="level1">
+<h1>1. Formulação do modelo</h1>
+<p><span class="math display">\[
+\ln(VAB_{it}) =
+\rho \ln(VAB_{i,t-1}) +
+\beta \ln(Crédito_{it}) +
+\gamma&#39; X_{it} +
+\alpha_i + \lambda_t + \varepsilon_{it}
+\]</span> onde</p>
+<p><span class="math inline">\(VAB_{it}\)</span>: valor adicionado bruto do município i no período t;</p>
+<p><span class="math inline">\(VAB_{i,t-1}\)</span>: VAB do mesmo município no período anterior;</p>
+<p><span class="math inline">\(Crédito_{it}\)</span>: crédito disponível no município i no período t;</p>
+<p><span class="math inline">\(X_{it}\)</span>: variáveis de controle, como emprego, população e investimento;</p>
+<p><span class="math inline">\(\rho\)</span>: coeficiente de persistência temporal do VAB;</p>
+<p><span class="math inline">\(\beta\)</span>: associação entre crédito e VAB, condicionada às demais variáveis;</p>
+<p><span class="math inline">\(\alpha_i\)</span> características específicas do município que não variam no tempo;</p>
+<p><span class="math inline">\(\lambda_t\)</span>: fatores comuns a todos os municípios em cada período;</p>
+<p><span class="math inline">\(\epsilon_{it}\)</span>: termo de erro.</p>
+</section>
+<section id="como-interpretar" class="level1">
+<h1>2. Como interpretar?</h1>
+<p>O coeficiente <span class="math inline">\(\rho\)</span> indica quanto da trajetória passada do VAB está relacionada ao seu valor atual. Por exemplo, um <span class="math inline">\(\rho\)</span> positivo e elevado sugere persistência: municípios que apresentavam VAB relativamente alto tendem a continuar apresentando VAB relativamente alto nos períodos seguintes.</p>
+<p>O coeficiente <span class="math inline">\(\beta\)</span> mede a associação entre crédito e VAB, considerando o VAB passado e as demais variáveis do modelo. Como as variáveis estão em logaritmos, <span class="math inline">\(\beta\)</span> pode ser interpretado como uma elasticidade de curto prazo: uma variação de 1% no crédito está associada a uma variação aproximada de <span class="math inline">\(\beta\)</span>% no VAB, mantidas as demais condições.</p>
+</section>
+<section id="por-que-é-chamado-de-dinâmico" class="level1">
+<h1>3. Por que é chamado de dinâmico?</h1>
+<p>Porque incorpora explicitamente a dimensão temporal: o resultado atual depende do resultado anterior. Isso é relevante para estudar fenômenos econômicos que não se ajustam instantaneamente, como investimento, produção, emprego e crédito.</p>
+</section>
+<section id="um-cuidado-econométrico" class="level1">
+<h1>4. Um cuidado econométrico</h1>
+<p>A inclusão do VAB defasado pode gerar endogeneidade em modelos de painel com efeitos fixos, especialmente quando há muitos municípios e poucos períodos. Por isso, a estimação convencional por efeitos fixos pode apresentar viés. Métodos como Arellano-Bond e System GMM podem ser alternativas, desde que suas hipóteses e a validade dos instrumentos sejam justificadas e testadas.</p>
+<p>Importante: incluir uma defasagem ajuda a representar a persistência temporal, mas não resolve automaticamente a causalidade reversa entre crédito e produção. A interpretação causal exige uma estratégia de identificação adequada.</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id = "quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+</body>
+
+</html>

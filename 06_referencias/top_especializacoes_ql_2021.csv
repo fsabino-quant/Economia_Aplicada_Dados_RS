@@ -1,0 +1,46 @@
+code_muni,name_muni,code_state,abbrev_state,name_state,code_region,name_region,year,geo_id,setor,QL,classificacao_ql
+4311130,Jari,43,RS,Rio Grande do Sul,4,Sul,2020,4311130,Agropecuária,5.4740016267963805,Especializacao elevada
+4314175,Pedras Altas,43,RS,Rio Grande do Sul,4,Sul,2020,4314175,Agropecuária,5.410427631473759,Especializacao elevada
+4311718,Maçambará,43,RS,Rio Grande do Sul,4,Sul,2020,4311718,Agropecuária,5.251644441089856,Especializacao elevada
+4311155,Jóia,43,RS,Rio Grande do Sul,4,Sul,2020,4311155,Agropecuária,5.030166585104757,Especializacao elevada
+4310876,Jacuizinho,43,RS,Rio Grande do Sul,4,Sul,2020,4310876,Agropecuária,5.009638677318456,Especializacao elevada
+4310553,Itacurubi,43,RS,Rio Grande do Sul,4,Sul,2020,4310553,Agropecuária,4.994698389222744,Especializacao elevada
+4316733,Santa Cecília do Sul,43,RS,Rio Grande do Sul,4,Sul,2020,4316733,Agropecuária,4.9813778979510825,Especializacao elevada
+4304655,Capão do Cipó,43,RS,Rio Grande do Sul,4,Sul,2020,4304655,Agropecuária,4.964468642388978,Especializacao elevada
+4302238,Boa Vista do Incra,43,RS,Rio Grande do Sul,4,Sul,2020,4302238,Agropecuária,4.949644437184865,Especializacao elevada
+4302220,Boa Vista do Cadeado,43,RS,Rio Grande do Sul,4,Sul,2020,4302220,Agropecuária,4.948660071935839,Especializacao elevada
+4300661,André da Rocha,43,RS,Rio Grande do Sul,4,Sul,2020,4300661,Agropecuária,4.935329320290533,Especializacao elevada
+4314779,Pontão,43,RS,Rio Grande do Sul,4,Sul,2020,4314779,Agropecuária,4.88633484335057,Especializacao elevada
+4305975,Coxilha,43,RS,Rio Grande do Sul,4,Sul,2020,4305975,Agropecuária,4.879776315498533,Especializacao elevada
+4304622,Capão Bonito do Sul,43,RS,Rio Grande do Sul,4,Sul,2020,4304622,Agropecuária,4.877985648966272,Especializacao elevada
+4305405,Chiapetta,43,RS,Rio Grande do Sul,4,Sul,2020,4305405,Agropecuária,4.84749459105738,Especializacao elevada
+4304358,Candiota,43,RS,Rio Grande do Sul,4,Sul,2020,4304358,Indústria,3.6325661395123583,Especializacao elevada
+4300901,Aratiba,43,RS,Rio Grande do Sul,4,Sul,2020,4300901,Indústria,3.11566160478323,Especializacao elevada
+4314472,Pinhal Grande,43,RS,Rio Grande do Sul,4,Sul,2020,4314472,Indústria,2.9586472917131164,Especializacao elevada
+4322004,Triunfo,43,RS,Rio Grande do Sul,4,Sul,2020,4322004,Indústria,2.9472778348367235,Especializacao elevada
+4310363,Imigrante,43,RS,Rio Grande do Sul,4,Sul,2020,4310363,Indústria,2.9242087491215836,Especializacao elevada
+4311627,Lindolfo Collor,43,RS,Rio Grande do Sul,4,Sul,2020,4311627,Indústria,2.7700107867065227,Especializacao elevada
+4316451,Salto do Jacuí,43,RS,Rio Grande do Sul,4,Sul,2020,4316451,Indústria,2.698744318295044,Especializacao elevada
+4322251,Tupandi,43,RS,Rio Grande do Sul,4,Sul,2020,4322251,Indústria,2.5931890344611404,Especializacao elevada
+4304804,Carlos Barbosa,43,RS,Rio Grande do Sul,4,Sul,2020,4304804,Indústria,2.5890622191757537,Especializacao elevada
+4309605,Horizontina,43,RS,Rio Grande do Sul,4,Sul,2020,4309605,Indústria,2.4636740456351487,Especializacao elevada
+4315149,Presidente Lucena,43,RS,Rio Grande do Sul,4,Sul,2020,4315149,Indústria,2.3679113552851323,Especializacao elevada
+4313060,Nova Hartz,43,RS,Rio Grande do Sul,4,Sul,2020,4313060,Indústria,2.3527837028189236,Especializacao elevada
+4314423,Picada Café,43,RS,Rio Grande do Sul,4,Sul,2020,4314423,Indústria,2.344754679649415,Especializacao elevada
+4309050,Glorinha,43,RS,Rio Grande do Sul,4,Sul,2020,4309050,Indústria,2.31212385894936,Especializacao elevada
+4312906,Nova Bassano,43,RS,Rio Grande do Sul,4,Sul,2020,4312906,Indústria,2.246320170181123,Especializacao elevada
+4314902,Porto Alegre,43,RS,Rio Grande do Sul,4,Sul,2020,4314902,Serviços,1.484259502344131,Especializacao relativa
+4310330,Imbé,43,RS,Rio Grande do Sul,4,Sul,2020,4310330,Serviços,1.4771509071804945,Especializacao relativa
+4301057,Arroio do Sal,43,RS,Rio Grande do Sul,4,Sul,2020,4301057,Serviços,1.4606464280772122,Especializacao relativa
+4321600,Tramandaí,43,RS,Rio Grande do Sul,4,Sul,2020,4321600,Serviços,1.4525822678488955,Especializacao relativa
+4305454,Cidreira,43,RS,Rio Grande do Sul,4,Sul,2020,4305454,Serviços,1.4011663626414401,Especializacao relativa
+4323804,Xangri-Lá,43,RS,Rio Grande do Sul,4,Sul,2020,4323804,Serviços,1.3981861180663402,Especializacao relativa
+4309100,Gramado,43,RS,Rio Grande do Sul,4,Sul,2020,4309100,Serviços,1.379662376655107,Especializacao relativa
+4304630,Capão da Canoa,43,RS,Rio Grande do Sul,4,Sul,2020,4304630,Serviços,1.3762989397781775,Especializacao relativa
+4300604,Alvorada,43,RS,Rio Grande do Sul,4,Sul,2020,4300604,Serviços,1.3762700805678931,Especializacao relativa
+4321436,Terra de Areia,43,RS,Rio Grande do Sul,4,Sul,2020,4321436,Serviços,1.3742828828550704,Especializacao relativa
+4314100,Passo Fundo,43,RS,Rio Grande do Sul,4,Sul,2020,4314100,Serviços,1.3673415570721392,Especializacao relativa
+4301636,Balneário Pinhal,43,RS,Rio Grande do Sul,4,Sul,2020,4301636,Serviços,1.3606092566790498,Especializacao relativa
+4321501,Torres,43,RS,Rio Grande do Sul,4,Sul,2020,4321501,Serviços,1.3564061224355901,Especializacao relativa
+4316907,Santa Maria,43,RS,Rio Grande do Sul,4,Sul,2020,4316907,Serviços,1.3523152548367778,Especializacao relativa
+4310538,Itaara,43,RS,Rio Grande do Sul,4,Sul,2020,4310538,Serviços,1.344636786084396,Especializacao relativa

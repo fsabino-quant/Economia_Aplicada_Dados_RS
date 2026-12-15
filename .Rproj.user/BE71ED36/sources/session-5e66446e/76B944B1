@@ -1,0 +1,26 @@
+{
+    "id": "76B944B1",
+    "path": "~/Economia_Aplicada_Dados_RS/02_codigos/00_setup.R",
+    "project_path": "02_codigos/00_setup.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1794928411709.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "68,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1794928053,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1794928053,
+    "read_only": false,
+    "read_only_alternatives": []
+}

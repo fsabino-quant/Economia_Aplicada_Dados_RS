@@ -1,0 +1,498 @@
+geo_id,geo_name,numero_setores_ql_maior_1,numero_setores_ql_maior_2,maior_ql,setor_maior_ql
+4314472,Pinhal Grande,2,1,2.9586472917131164,Industria
+4313011,Nova Candelária,2,1,2.8584286032262636,Agropecuaria
+4319802,São Vicente do Sul,2,1,2.741253145274822,Agropecuaria
+4316451,Salto do Jacuí,2,1,2.698744318295044,Industria
+4314134,Paulo Bento,2,1,2.5021102088202922,Agropecuaria
+4315305,Quaraí,2,1,2.3083255546250454,Agropecuaria
+4318499,São José do Inhacorá,2,1,2.3017642878783255,Agropecuaria
+4307864,Fagundes Varela,2,1,2.2876948321337425,Agropecuaria
+4301859,Barra do Guarita,2,1,2.2673546410887244,Agropecuaria
+4321956,Trindade do Sul,2,1,2.260247768030014,Agropecuaria
+4312906,Nova Bassano,2,1,2.246320170181123,Industria
+4300059,Água Santa,2,1,2.216939647150689,Agropecuaria
+4314464,Pinhal da Serra,2,2,2.1855535031656705,Industria
+4316956,Santa Maria do Herval,2,1,2.177337501305673,Agropecuaria
+4303558,Camargo,2,1,2.1739243816092744,Industria
+4302253,Boa Vista do Sul,2,1,2.1101003543385564,Agropecuaria
+4301651,Barão,2,1,2.091430311727833,Industria
+4308300,Fontoura Xavier,2,1,2.0888837497418753,Agropecuaria
+4305173,Cerro Grande do Sul,2,1,2.074206554310303,Agropecuaria
+4316303,Roque Gonzales,2,1,2.059439413671764,Industria
+4323770,Westfália,2,1,2.044824059330976,Agropecuaria
+4300570,Alto Feliz,2,1,2.0290503368357857,Agropecuaria
+4305959,Cotiporã,2,1,2.0129513498173286,Agropecuaria
+4313359,Nova Roma do Sul,2,1,2.0103190023766335,Agropecuaria
+4313102,Nova Palma,2,0,1.9976527889107631,Agropecuaria
+4323309,Vila Flores,2,0,1.9870841012832379,Industria
+4306957,Entre Rios do Sul,2,0,1.928653541611888,Industria
+4314159,Paverama,2,0,1.9136161578853048,Agropecuaria
+4312708,Nonoai,2,0,1.8738603979220958,Agropecuaria
+4301404,Arvorezinha,2,0,1.8245040812032876,Agropecuaria
+4322400,Uruguaiana,2,0,1.81796172986328,Agropecuaria
+4314753,Poço das Antas,2,0,1.7678188425166383,Agropecuaria
+4302659,Brochier,2,0,1.7385766133761453,Agropecuaria
+4301107,Arroio dos Ratos,2,0,1.7121674834932126,Agropecuaria
+4321402,Tenente Portela,2,0,1.703326785181457,Agropecuaria
+4316501,Salvador do Sul,2,0,1.668372921226915,Agropecuaria
+4313656,Palmares do Sul,2,0,1.659245837219422,Agropecuaria
+4303608,Cambará do Sul,2,0,1.6386990163302875,Agropecuaria
+4309209,Gravataí,2,0,1.594898101476161,Industria
+4312807,Nova Araçá,2,0,1.5862414196985724,Industria
+4312153,Mato Leitão,2,0,1.5819649349161518,Agropecuaria
+4317400,Santiago,2,0,1.5771247291810535,Agropecuaria
+4318432,São João do Polêsine,2,0,1.5539067968394402,Agropecuaria
+4320008,Sapucaia do Sul,2,0,1.5523702412521014,Industria
+4311809,Marau,2,0,1.5446062821547686,Industria
+4314001,Paraí,2,0,1.5428102820591667,Agropecuaria
+4305108,Caxias do Sul,2,0,1.5055868549598168,Industria
+4312476,Morro Reuter,2,0,1.485142847909085,Industria
+4313375,Nova Santa Rita,2,0,1.479475520643969,Industria
+4312450,Morro Redondo,2,0,1.4756336154752856,Agropecuaria
+4307005,Erechim,2,0,1.4659053539963163,Industria
+4314704,Planalto,2,0,1.458558918498077,Agropecuaria
+4307609,Estância Velha,2,0,1.433483067615729,Industria
+4322541,Vale Real,2,0,1.4188320097430163,Industria
+4309308,Guaíba,2,0,1.3948259109919372,Industria
+4304663,Capão do Leão,2,0,1.36572449683433,Agropecuaria
+4318507,São José do Norte,2,0,1.352373481631623,Industria
+4306809,Encantado,2,0,1.347354336439298,Industria
+4306106,Cruz Alta,2,0,1.331911301311148,Agropecuaria
+4306205,Cruzeiro do Sul,2,0,1.3217675512809213,Agropecuaria
+4315107,Porto Xavier,2,0,1.296381383762154,Agropecuaria
+4306551,Dom Pedro de Alcântara,2,0,1.2652536629264508,Servicos
+4310801,Ivoti,2,0,1.2576193854963982,Industria
+4314050,Parobé,2,0,1.2560280006712787,Industria
+4321808,Três de Maio,2,0,1.255079784366292,Agropecuaria
+4318705,São Leopoldo,2,0,1.2493928147047564,Industria
+4320701,Sobradinho,2,0,1.2328955438811848,Servicos
+4309555,Harmonia,2,0,1.229235686205864,Industria
+4311403,Lajeado,2,0,1.228537753785205,Industria
+4316808,Santa Cruz do Sul,2,0,1.225926280876476,Industria
+4313409,Novo Hamburgo,2,0,1.2054045188759563,Servicos
+4317202,Santa Rosa,2,0,1.1978001299374064,Industria
+4321907,Três Passos,2,0,1.1937872057648087,Agropecuaria
+4307708,Esteio,2,0,1.1918495432767726,Servicos
+4303103,Cachoeirinha,2,0,1.1851956181908194,Servicos
+4304408,Canela,2,0,1.161973609213946,Servicos
+4308003,Faxinal do Soturno,2,0,1.1608032331176856,Servicos
+4300646,Ametista do Sul,2,0,1.151288637268215,Industria
+4308102,Feliz,2,0,1.1488512692355517,Industria
+4318408,São Jerônimo,2,0,1.1442193618604606,Servicos
+4319505,São Sebastião do Caí,2,0,1.1357763034608348,Servicos
+4313201,Nova Petrópolis,2,0,1.1178785676376366,Servicos
+4320552,Sertão Santana,2,0,1.1041083040180346,Agropecuaria
+4320107,Sarandi,2,0,1.0741192022874453,Servicos
+4310207,Ijuí,2,0,1.0617192880637552,Servicos
+4320404,Serafina Corrêa,2,0,1.0469296525802416,Industria
+4311130,Jari,1,1,5.4740016267963805,Agropecuaria
+4314175,Pedras Altas,1,1,5.410427631473759,Agropecuaria
+4311718,Maçambará,1,1,5.251644441089856,Agropecuaria
+4311155,Jóia,1,1,5.030166585104757,Agropecuaria
+4310876,Jacuizinho,1,1,5.009638677318456,Agropecuaria
+4310553,Itacurubi,1,1,4.994698389222744,Agropecuaria
+4316733,Santa Cecília do Sul,1,1,4.9813778979510825,Agropecuaria
+4304655,Capão do Cipó,1,1,4.964468642388978,Agropecuaria
+4302238,Boa Vista do Incra,1,1,4.949644437184865,Agropecuaria
+4302220,Boa Vista do Cadeado,1,1,4.948660071935839,Agropecuaria
+4300661,André da Rocha,1,1,4.935329320290533,Agropecuaria
+4314779,Pontão,1,1,4.88633484335057,Agropecuaria
+4305975,Coxilha,1,1,4.879776315498533,Agropecuaria
+4304622,Capão Bonito do Sul,1,1,4.877985648966272,Agropecuaria
+4305405,Chiapetta,1,1,4.84749459105738,Agropecuaria
+4319125,São Martinho da Serra,1,1,4.829321141278984,Agropecuaria
+4306429,Dois Irmãos das Missões,1,1,4.779711664797377,Agropecuaria
+4301875,Barra do Quaraí,1,1,4.74295838525952,Agropecuaria
+4322350,União da Serra,1,1,4.730434909446513,Agropecuaria
+4316972,Santa Margarida do Sul,1,1,4.725158102243453,Agropecuaria
+4306379,Dilermando de Aguiar,1,1,4.712062190672831,Agropecuaria
+4302154,Boa Vista das Missões,1,1,4.708203006857261,Agropecuaria
+4315321,Quevedos,1,1,4.679593182255916,Agropecuaria
+4322376,Unistalda,1,1,4.67758951366458,Agropecuaria
+4311759,Manoel Viana,1,1,4.670105437280424,Agropecuaria
+4315958,Rolador,1,1,4.669015569259024,Agropecuaria
+4314308,Pejuçara,1,1,4.583284818696049,Agropecuaria
+4300851,Arambaré,1,1,4.582935693010904,Agropecuaria
+4309258,Guabiju,1,1,4.5801320688265585,Agropecuaria
+4315313,Quatro Irmãos,1,1,4.572021869998658,Agropecuaria
+4320503,Sertão,1,1,4.564980350506268,Agropecuaria
+4319158,São Miguel das Missões,1,1,4.56034437149036,Agropecuaria
+4307831,Eugênio de Castro,1,1,4.555547718807495,Agropecuaria
+4310579,Itapuca,1,1,4.5170550614243234,Agropecuaria
+4317707,Santo Antônio das Missões,1,1,4.5106063829916545,Agropecuaria
+4307401,Esmeralda,1,1,4.496399164650153,Agropecuaria
+4301925,Barra do Rio Azul,1,1,4.493903228137485,Agropecuaria
+4302501,Bossoroca,1,1,4.483569532971433,Agropecuaria
+4305603,Colorado,1,1,4.444147708806969,Agropecuaria
+4317004,Santana da Boa Vista,1,1,4.443674700891495,Agropecuaria
+4311502,Lavras do Sul,1,1,4.438900029505607,Agropecuaria
+4308656,Garruchos,1,1,4.436333549541384,Agropecuaria
+4312179,Mato Queimado,1,1,4.388433937153274,Agropecuaria
+4311270,Lagoa dos Três Cantos,1,1,4.374427072689065,Agropecuaria
+4322343,Ubiretama,1,1,4.359147972515928,Agropecuaria
+4320578,Sete de Setembro,1,1,4.357498884247402,Agropecuaria
+4312625,Muliterno,1,1,4.348645534132076,Agropecuaria
+4305850,Coqueiros do Sul,1,1,4.341225523275115,Agropecuaria
+4314787,Ponte Preta,1,1,4.299826009737727,Agropecuaria
+4312617,Muitos Capões,1,1,4.29666842460825,Agropecuaria
+4306320,Derrubadas,1,1,4.286946496245886,Agropecuaria
+4322855,Vespasiano Correa,1,1,4.2848002551945745,Agropecuaria
+4317954,Santo Expedito do Sul,1,1,4.249728068212868,Agropecuaria
+4305371,Charrua,1,1,4.232771632345325,Agropecuaria
+4309951,Ibirapuitã,1,1,4.204308993065666,Agropecuaria
+4313425,Novo Machado,1,1,4.20272032975068,Agropecuaria
+4309126,Gramado dos Loureiros,1,1,4.1994944374022065,Agropecuaria
+4301305,Arroio Grande,1,1,4.191909341087608,Agropecuaria
+4320321,Senador Salgado Filho,1,1,4.1815182074415835,Agropecuaria
+4319737,São Valério do Sul,1,1,4.174234689615605,Agropecuaria
+4310462,Ipiranga do Sul,1,1,4.168820338943906,Agropecuaria
+4300034,Aceguá,1,1,4.155327670461703,Agropecuaria
+4302584,Bozano,1,1,4.145074026539709,Agropecuaria
+4306130,Cruzaltense,1,1,4.1420208643763035,Agropecuaria
+4308458,Fortaleza dos Valos,1,1,4.128746164894866,Agropecuaria
+4300554,Alto Alegre,1,1,4.123315840878814,Agropecuaria
+4322186,Tupanci do Sul,1,1,4.117567839969517,Agropecuaria
+4306072,Cristal do Sul,1,1,4.115488915909954,Agropecuaria
+4323754,Vitória das Missões,1,1,4.114926588961228,Agropecuaria
+4301800,Barracão,1,1,4.097662519991917,Agropecuaria
+4314605,Piratini,1,1,4.0919173574581436,Agropecuaria
+4308250,Floriano Peixoto,1,1,4.089950316837908,Agropecuaria
+4300471,Almirante Tamandaré do Sul,1,1,4.087058777713937,Agropecuaria
+4302907,Cacequi,1,1,4.084738488814324,Agropecuaria
+4312674,Nicolau Vergueiro,1,1,4.082953928558268,Agropecuaria
+4316436,Saldanha Marinho,1,1,4.0695759313897995,Agropecuaria
+4315453,Relvado,1,1,4.068560170788632,Agropecuaria
+4323358,Vila Lângaro,1,1,4.06266807900445,Agropecuaria
+4304853,Carlos Gomes,1,1,4.06128943333317,Agropecuaria
+4305116,Centenário,1,1,4.049866623635771,Agropecuaria
+4312351,Montauri,1,1,4.042266919903043,Agropecuaria
+4310413,Inhacorá,1,1,4.026039906192996,Agropecuaria
+4307104,Herval,1,1,4.025982682606996,Agropecuaria
+4304614,Canudos do Vale,1,1,4.016649915789937,Agropecuaria
+4317558,Santo Antônio do Palma,1,1,4.0128014149103794,Agropecuaria
+4311643,Linha Nova,1,1,3.995611064386101,Agropecuaria
+4319208,São Nicolau,1,1,3.990004963086777,Agropecuaria
+4308805,General Câmara,1,1,3.9856248284709106,Agropecuaria
+4303673,Campestre da Serra,1,1,3.981156046443894,Agropecuaria
+4307815,Estrela Velha,1,1,3.9810789768189245,Agropecuaria
+4308052,Faxinalzinho,1,1,3.9782274012307934,Agropecuaria
+4305900,Coronel Bicaco,1,1,3.9722515259251785,Agropecuaria
+4310751,Ivorá,1,1,3.965321329199358,Agropecuaria
+4305009,Catuípe,1,1,3.9456408572636805,Agropecuaria
+4314555,Pirapó,1,1,3.9453394980611884,Agropecuaria
+4306734,Doutor Maurício Cardoso,1,1,3.9382273154086107,Agropecuaria
+4315354,Quinze de Novembro,1,1,3.9327095722547867,Agropecuaria
+4309803,Ibiaçá,1,1,3.925114662178161,Agropecuaria
+4315172,Protásio Alves,1,1,3.9037374479198537,Agropecuaria
+4312138,Mato Castelhano,1,1,3.901095437484381,Agropecuaria
+4323200,Victor Graeff,1,1,3.8909302630361497,Agropecuaria
+4315552,Rio dos Índios,1,1,3.890455880009947,Agropecuaria
+4308854,Gentil,1,1,3.8853832265361317,Agropecuaria
+4319372,São Pedro do Butiá,1,1,3.8764133416706565,Agropecuaria
+4316709,Santa Bárbara do Sul,1,1,3.86627546098062,Agropecuaria
+4322202,Tupanciretã,1,1,3.853518918038636,Agropecuaria
+4305157,Cerro Grande,1,1,3.8529084633224566,Agropecuaria
+4313334,Nova Ramada,1,1,3.841613557241922,Agropecuaria
+4307054,Ernestina,1,1,3.8347780015518538,Agropecuaria
+4312377,Monte Alegre dos Campos,1,1,3.812624054754289,Agropecuaria
+4305306,Chapada,1,1,3.8056853633191947,Agropecuaria
+4312500,Mostardas,1,1,3.8050466708680095,Agropecuaria
+4305835,Coqueiro Baixo,1,1,3.800933548732316,Agropecuaria
+4318101,São Francisco de Assis,1,1,3.7955308940189973,Agropecuaria
+4305504,Ciríaco,1,1,3.7846665251622995,Agropecuaria
+4311254,Lagoão,1,1,3.77231951258269,Agropecuaria
+4322327,Turuçu,1,1,3.7576602143477986,Agropecuaria
+4320230,Sede Nova,1,1,3.75478844167451,Agropecuaria
+4302303,Bom Jesus,1,1,3.74487087517385,Agropecuaria
+4310439,Ipê,1,1,3.7425328389084793,Agropecuaria
+4317756,Santo Antônio do Planalto,1,1,3.7240064228957213,Agropecuaria
+4322558,Vanini,1,1,3.721700436594769,Agropecuaria
+4306908,Encruzilhada do Sul,1,1,3.7126489639223164,Agropecuaria
+4322905,Viadutos,1,1,3.694418318008277,Agropecuaria
+4305124,Cerrito,1,1,3.68385395864718,Agropecuaria
+4318440,São Jorge,1,1,3.682294914297888,Agropecuaria
+4313466,Novo Xingu,1,1,3.679734438066768,Agropecuaria
+4316204,Rondinha,1,1,3.6793836642463003,Agropecuaria
+4306924,Engenho Velho,1,1,3.6694871301796512,Agropecuaria
+4303202,Cacique Doble,1,1,3.658622631510011,Agropecuaria
+4323101,Vicente Dutra,1,1,3.6532291815029123,Agropecuaria
+4314068,Passa Sete,1,1,3.6501360345934653,Agropecuaria
+4323606,Vista Alegre do Prata,1,1,3.6458217944351934,Agropecuaria
+4311601,Liberato Salzano,1,1,3.638073366061134,Agropecuaria
+4313441,Novo Tiradentes,1,1,3.6343428262086475,Agropecuaria
+4304358,Candiota,1,1,3.6325661395123583,Industria
+4320453,Sério,1,1,3.6270755971761224,Agropecuaria
+4309159,Gramado Xavier,1,1,3.6090740813292292,Agropecuaria
+4303806,Campinas do Sul,1,1,3.5895421572949253,Agropecuaria
+4313391,Novo Cabrais,1,1,3.585736029666098,Agropecuaria
+4314209,Pedro Osório,1,1,3.577384306702428,Agropecuaria
+4306056,Cristal,1,1,3.5741815504048025,Agropecuaria
+4322525,Vale Verde,1,1,3.574105274306785,Agropecuaria
+4323705,Vista Gaúcha,1,1,3.5733602029945843,Agropecuaria
+4304101,Campos Borges,1,1,3.5693082831793794,Agropecuaria
+4322152,Tunas,1,1,3.556151131291678,Agropecuaria
+4304697,Capitão,1,1,3.556010623449922,Agropecuaria
+4310900,Jacutinga,1,1,3.5496093971796276,Agropecuaria
+4307450,Esperança do Sul,1,1,3.510282407848897,Agropecuaria
+4323507,Vista Alegre,1,1,3.504036650104252,Agropecuaria
+4323457,Vila Nova do Sul,1,1,3.5032821208056433,Agropecuaria
+4303707,Campina das Missões,1,1,3.500191613488202,Agropecuaria
+4305447,Chuvisca,1,1,3.5001416214170082,Agropecuaria
+4315057,Porto Mauá,1,1,3.4825362901434054,Agropecuaria
+4301503,Augusto Pestana,1,1,3.4772197167166485,Agropecuaria
+4319364,São Pedro das Missões,1,1,3.476080597729655,Agropecuaria
+4303301,Caibaté,1,1,3.4736329064369205,Agropecuaria
+4300455,Alegria,1,1,3.470790356820468,Agropecuaria
+4320263,Segredo,1,1,3.4592572295329704,Agropecuaria
+4303400,Caiçara,1,1,3.4574940372957323,Agropecuaria
+4300208,Ajuricaba,1,1,3.453900504872538,Agropecuaria
+4314498,Pinheirinho do Vale,1,1,3.420563743576588,Agropecuaria
+4307302,Erval Seco,1,1,3.4160265975321304,Agropecuaria
+4305702,Condor,1,1,3.410682461470574,Agropecuaria
+4321626,Travesseiro,1,1,3.406876106248485,Agropecuaria
+4306601,Dom Pedrito,1,1,3.404941275113608,Agropecuaria
+4310652,Itati,1,1,3.397693822455768,Agropecuaria
+4306973,Erebango,1,1,3.3880254618443604,Agropecuaria
+4308409,Formigueiro,1,1,3.382540527144466,Agropecuaria
+4315073,Porto Vera Cruz,1,1,3.3740109966587424,Agropecuaria
+4320859,Tabaí,1,1,3.362766793635833,Agropecuaria
+4320602,Severiano de Almeida,1,1,3.3620170895835075,Agropecuaria
+4302600,Braga,1,1,3.355363955386479,Agropecuaria
+4302378,Bom Progresso,1,1,3.353301901233212,Agropecuaria
+4305934,Coronel Pilar,1,1,3.333000382682447,Agropecuaria
+4305871,Coronel Barros,1,1,3.3258949753137528,Agropecuaria
+4311239,Lagoa Bonita do Sul,1,1,3.3081922177919947,Agropecuaria
+4318200,São Francisco de Paula,1,1,3.306635436087135,Agropecuaria
+4312427,Mormaço,1,1,3.3025430088852694,Agropecuaria
+4318457,São José das Missões,1,1,3.3000849627616615,Agropecuaria
+4316428,Sagrada Família,1,1,3.2879406256130626,Agropecuaria
+4317301,Santa Vitória do Palmar,1,1,3.276433681951915,Agropecuaria
+4318622,São José dos Ausentes,1,1,3.274023264241132,Agropecuaria
+4313607,Paim Filho,1,1,3.2724648593884593,Agropecuaria
+4315206,Putinga,1,1,3.2710384643811463,Agropecuaria
+4310850,Jaboticaba,1,1,3.263016368810197,Agropecuaria
+4311429,Lajeado do Bugre,1,1,3.2591585050256637,Agropecuaria
+4312005,Mariano Moro,1,1,3.258602870452439,Agropecuaria
+4309001,Giruá,1,1,3.25804101954298,Agropecuaria
+4309902,Ibiraiaras,1,1,3.2534432189298412,Agropecuaria
+4310405,Independência,1,1,3.2373508965463675,Agropecuaria
+4301750,Barão do Triunfo,1,1,3.228155088275331,Agropecuaria
+4302451,Boqueirão do Leão,1,1,3.2248186584532936,Agropecuaria
+4311700,Machadinho,1,1,3.223831852261062,Agropecuaria
+4313706,Palmeira das Missões,1,1,3.221869496419618,Agropecuaria
+4321477,Tiradentes do Sul,1,1,3.2209395032138612,Agropecuaria
+4320651,Silveira Martins,1,1,3.2137184329736774,Agropecuaria
+4306304,David Canabarro,1,1,3.206661240765202,Agropecuaria
+4311981,Mariana Pimentel,1,1,3.2065880368009956,Agropecuaria
+4311007,Jaguarão,1,1,3.1957150595447597,Agropecuaria
+4319604,São Sepé,1,1,3.189904466060342,Agropecuaria
+4321493,Toropi,1,1,3.184180602847854,Agropecuaria
+4314456,Pinhal,1,1,3.175781957445633,Agropecuaria
+4301909,Barra do Ribeiro,1,1,3.1531564151272242,Agropecuaria
+4321105,Tapes,1,1,3.1397255744215693,Agropecuaria
+4310702,Itatiba do Sul,1,1,3.136385898321641,Agropecuaria
+4300901,Aratiba,1,1,3.11566160478323,Industria
+4315404,Redentora,1,1,3.115023480838067,Agropecuaria
+4319307,São Paulo das Missões,1,1,3.098159830871691,Agropecuaria
+4314076,Passo do Sobrado,1,1,3.0789994402748824,Agropecuaria
+4321634,Três Arroios,1,1,3.075466876535083,Agropecuaria
+4313003,Nova Bréscia,1,1,3.070836737594615,Agropecuaria
+4320305,Selbach,1,1,3.070624703242513,Agropecuaria
+4310603,Itaqui,1,1,3.069449857253306,Agropecuaria
+4316105,Ronda Alta,1,1,3.0686262127599706,Agropecuaria
+4318424,São João da Urtiga,1,1,3.0607795497475263,Agropecuaria
+4300703,Anta Gorda,1,1,3.0583782199532528,Agropecuaria
+4306502,Dom Feliciano,1,1,3.056834995231912,Agropecuaria
+4315156,Progresso,1,1,3.0513891279708814,Agropecuaria
+4309571,Herveiras,1,1,3.043748363290527,Agropecuaria
+4308433,Forquetinha,1,1,3.0347235940761683,Agropecuaria
+4315008,Porto Lucena,1,1,3.0247165252882087,Agropecuaria
+4306932,Entre-ijuís,1,1,3.01128407726155,Agropecuaria
+4304952,Caseiros,1,1,3.0108291617876883,Agropecuaria
+4301552,Áurea,1,1,3.0079144881729007,Agropecuaria
+4314027,Paraíso do Sul,1,1,2.9992661413435022,Agropecuaria
+4319109,São Martinho,1,1,2.9914926278006235,Agropecuaria
+4309704,Humaitá,1,1,2.9820284341727574,Agropecuaria
+4302006,Barros Cassal,1,1,2.9731515795195613,Agropecuaria
+4301073,Arroio do Padre,1,1,2.972773112642266,Agropecuaria
+4315503,Restinga Sêca,1,1,2.9574382657396465,Agropecuaria
+4312203,Maximiliano de Almeida,1,1,2.957189695107556,Agropecuaria
+4313490,Novo Barreiro,1,1,2.9569745772071894,Agropecuaria
+4322004,Triunfo,1,1,2.9472778348367235,Industria
+4315131,Pouso Novo,1,1,2.9469392634301204,Agropecuaria
+4311791,Maratá,1,1,2.9450019639559,Agropecuaria
+4311205,Júlio de Castilhos,1,1,2.936633366170001,Agropecuaria
+4309753,Ibarama,1,1,2.935475951320595,Agropecuaria
+4307500,Espumoso,1,1,2.9323362423787227,Agropecuaria
+4315701,Rio Pardo,1,1,2.9311415825353477,Agropecuaria
+4304671,Capivari do Sul,1,1,2.9309516290161914,Agropecuaria
+4310363,Imigrante,1,1,2.9242087491215836,Industria
+4304309,Cândido Godói,1,1,2.918773659823081,Agropecuaria
+4317806,Santo Augusto,1,1,2.9154832463865765,Agropecuaria
+4322533,Vale do Sol,1,1,2.9029347765234044,Agropecuaria
+4305587,Colinas,1,1,2.8859423655488223,Agropecuaria
+4318614,São José do Sul,1,1,2.872024809467756,Agropecuaria
+4312443,Morrinhos do Sul,1,1,2.8590931799313437,Agropecuaria
+4312757,Nova Alvorada,1,1,2.853794735217102,Agropecuaria
+4312955,Nova Boa Vista,1,1,2.833704103368885,Agropecuaria
+4323408,Vila Maria,1,1,2.8248796249264427,Agropecuaria
+4321857,Três Palmeiras,1,1,2.824310096049762,Agropecuaria
+4311734,Mampituba,1,1,2.8199229954278953,Agropecuaria
+4317251,Santa Tereza,1,1,2.790844637551208,Agropecuaria
+4319711,São Valentim do Sul,1,1,2.772936906269882,Agropecuaria
+4318804,São Lourenço do Sul,1,1,2.772770027266506,Agropecuaria
+4311627,Lindolfo Collor,1,1,2.7700107867065227,Industria
+4321832,Três Forquilhas,1,1,2.7628136294650822,Agropecuaria
+4319703,São Valentim,1,1,2.7617766301549533,Agropecuaria
+4321469,Tio Hugo,1,1,2.7576962568635754,Agropecuaria
+4313086,Nova Pádua,1,1,2.7568060979043247,Agropecuaria
+4318309,São Gabriel,1,1,2.7537794667481643,Agropecuaria
+4305132,Cerro Branco,1,1,2.748380971837705,Agropecuaria
+4312252,Minas do Leão,1,1,2.7404846310159385,Agropecuaria
+4316477,Salvador das Missões,1,1,2.73879187378943,Agropecuaria
+4309506,Guarani das Missões,1,1,2.736298858847426,Agropecuaria
+4300638,Amaral Ferrador,1,1,2.733892075828664,Agropecuaria
+4311122,Jaquirana,1,1,2.733441248877271,Agropecuaria
+4302055,Benjamin Constant do Sul,1,1,2.7322135263311687,Agropecuaria
+4301206,Arroio do Tigre,1,1,2.7280503853554374,Agropecuaria
+4312104,Mata,1,1,2.7066700126355356,Agropecuaria
+4300307,Alecrim,1,1,2.70261879943554,Agropecuaria
+4307203,Erval Grande,1,1,2.701651501221985,Agropecuaria
+4301701,Barão de Cotegipe,1,1,2.694453327314407,Agropecuaria
+4321329,Taquaruçu do Sul,1,1,2.6903090423185887,Agropecuaria
+4322301,Tuparendi,1,1,2.6863629883108864,Agropecuaria
+4318051,São Domingos do Sul,1,1,2.683443406860874,Agropecuaria
+4309654,Hulha Negra,1,1,2.676046657814195,Agropecuaria
+4306007,Crissiumal,1,1,2.6742583697579585,Agropecuaria
+4320354,Sentinela do Sul,1,1,2.6566837124271854,Agropecuaria
+4316402,Rosário do Sul,1,1,2.652626543169393,Agropecuaria
+4318606,São José do Ouro,1,1,2.647800010902867,Agropecuaria
+4318465,São José do Herval,1,1,2.6442303804961718,Agropecuaria
+4300406,Alegrete,1,1,2.6409440084993987,Agropecuaria
+4312054,Marques de Souza,1,1,2.6324028268675717,Agropecuaria
+4322251,Tupandi,1,1,2.5931890344611404,Industria
+4304804,Carlos Barbosa,1,1,2.5890622191757537,Industria
+4306353,Dezesseis de Novembro,1,1,2.573264207696728,Agropecuaria
+4322103,Tucunduva,1,1,2.565846426761364,Agropecuaria
+4304507,Canguçu,1,1,2.5609377968012086,Agropecuaria
+4306759,Doutor Ricardo,1,1,2.550187500917159,Agropecuaria
+4321352,Tavares,1,1,2.5345478061219353,Agropecuaria
+4320677,Sinimbu,1,1,2.5231063202454855,Agropecuaria
+4306452,Dois Lajeados,1,1,2.479604219581684,Agropecuaria
+4304002,Campo Novo,1,1,2.4744727886315925,Agropecuaria
+4309605,Horizontina,1,1,2.4636740456351487,Industria
+4313953,Pantano Grande,1,1,2.455703947967107,Agropecuaria
+4310306,Ilópolis,1,1,2.4351175850028444,Agropecuaria
+4300505,Alpestre,1,1,2.3962195439014033,Agropecuaria
+4312302,Miraguaí,1,1,2.371597489160992,Agropecuaria
+4306700,Dona Francisca,1,1,2.370704263494757,Agropecuaria
+4315149,Presidente Lucena,1,1,2.3679113552851323,Industria
+4311106,Jaguari,1,1,2.367147536485273,Agropecuaria
+4313060,Nova Hartz,1,1,2.3527837028189236,Industria
+4311908,Marcelino Ramos,1,1,2.348439543565026,Agropecuaria
+4312385,Monte Belo do Sul,1,1,2.3458752608958684,Agropecuaria
+4314423,Picada Café,1,1,2.344754679649415,Industria
+4315909,Rodeio Bonito,1,1,2.3216709925168213,Agropecuaria
+4304713,Caraá,1,1,2.3149592741858833,Agropecuaria
+4309050,Glorinha,1,1,2.31212385894936,Industria
+4317905,Santo Cristo,1,1,2.2944078793718536,Agropecuaria
+4319406,São Pedro do Sul,1,1,2.290380378223501,Agropecuaria
+4308706,Gaurama,1,1,2.275173471626365,Agropecuaria
+4318002,São Borja,1,1,2.268736221776719,Agropecuaria
+4300109,Agudo,1,1,2.257276009219891,Agropecuaria
+4310504,Iraí,1,1,2.248971220225437,Agropecuaria
+4314548,Pinto Bandeira,1,1,2.222120014165832,Agropecuaria
+4305801,Constantina,1,1,2.213025834848896,Agropecuaria
+4318903,São Luiz Gonzaga,1,1,2.1980445653032548,Agropecuaria
+4308607,Garibaldi,1,1,2.180331644399184,Industria
+4313805,Palmitinho,1,1,2.1678363119565183,Agropecuaria
+4312401,Montenegro,1,1,2.1339352694494886,Industria
+4308201,Flores da Cunha,1,1,2.1271076935606916,Industria
+4305355,Charqueadas,1,1,2.087184382756528,Industria
+4314035,Pareci Novo,1,1,2.086116215004142,Agropecuaria
+4308078,Fazenda Vilanova,1,1,2.08563378260954,Agropecuaria
+4310108,Igrejinha,1,1,2.050326790533642,Industria
+4322509,Vacaria,1,1,2.041931379313125,Agropecuaria
+4310009,Ibirubá,1,1,2.031690447355733,Agropecuaria
+4320800,Soledade,1,1,2.0279080041054804,Agropecuaria
+4312609,Muçum,1,1,2.025338493162396,Industria
+4312658,Não-Me-Toque,1,1,2.024459718492035,Industria
+4303004,Cachoeira do Sul,1,1,2.0200424355580524,Agropecuaria
+4315800,Roca Sales,1,1,2.018599461625885,Industria
+4322806,Veranópolis,1,1,2.018215619718146,Industria
+4314506,Pinheiro Machado,1,1,2.002610242194207,Agropecuaria
+4301008,Arroio do Meio,1,1,2.001603520672628,Industria
+4304200,Candelária,1,0,1.9864745598428681,Agropecuaria
+4319901,Sapiranga,1,0,1.986370910696001,Industria
+4313904,Panambi,1,0,1.9798642283120667,Industria
+4304903,Casca,1,0,1.9754106431501495,Agropecuaria
+4303905,Campo Bom,1,0,1.973488957677444,Industria
+4311304,Lagoa Vermelha,1,0,1.9689450127110646,Agropecuaria
+4316600,Sananduva,1,0,1.9514878131167073,Agropecuaria
+4316758,Santa Clara do Sul,1,0,1.924629832772613,Industria
+4320206,Seberi,1,0,1.9205048863112764,Agropecuaria
+4315750,Riozinho,1,0,1.9202467210911551,Industria
+4319356,São Pedro da Serra,1,0,1.8975962365968553,Agropecuaria
+4302204,Boa Vista do Buricá,1,0,1.873210695306185,Agropecuaria
+4300877,Araricá,1,0,1.8458173868601582,Industria
+4304606,Canoas,1,0,1.8399560479416304,Industria
+4321006,Tapera,1,0,1.803457557836367,Agropecuaria
+4320909,Tapejara,1,0,1.794700025443085,Industria
+4319000,São Marcos,1,0,1.7808018361022877,Industria
+4303509,Camaquã,1,0,1.7801336662987126,Agropecuaria
+4314803,Portão,1,0,1.7768962517061526,Industria
+4301958,Barra Funda,1,0,1.7766255257419399,Agropecuaria
+4306403,Dois Irmãos,1,0,1.7626784848297952,Industria
+4307807,Estrela,1,0,1.70476438768498,Industria
+4313037,Nova Esperança do Sul,1,0,1.7008380228508804,Agropecuaria
+4313300,Nova Prata,1,0,1.6970351764610547,Industria
+4302709,Butiá,1,0,1.6955543337584478,Agropecuaria
+4321709,Três Coroas,1,0,1.6941363755760488,Industria
+4302352,Bom Princípio,1,0,1.693424019636051,Industria
+4307906,Farroupilha,1,0,1.6788827318291408,Industria
+4319752,São Vendelino,1,0,1.6767062045261434,Industria
+4302808,Caçapava do Sul,1,0,1.6545953695578413,Agropecuaria
+4317103,Santana do Livramento,1,0,1.6311375427328858,Agropecuaria
+4321303,Taquari,1,0,1.6251190376358988,Industria
+4302105,Bento Gonçalves,1,0,1.6181295740697834,Industria
+4300802,Antônio Prado,1,0,1.597854980018691,Industria
+4315602,Rio Grande,1,0,1.5890748964247179,Industria
+4308904,Getúlio Vargas,1,0,1.5874538784847931,Agropecuaria
+4314902,Porto Alegre,1,0,1.484259502344131,Servicos
+4310330,Imbé,1,0,1.4771509071804945,Servicos
+4301057,Arroio do Sal,1,0,1.4606464280772122,Servicos
+4322608,Venâncio Aires,1,0,1.4577243119437637,Industria
+4321600,Tramandaí,1,0,1.4525822678488955,Servicos
+4309407,Guaporé,1,0,1.4524822912606037,Industria
+4316006,Rolante,1,0,1.449402700697429,Industria
+4302402,Bom Retiro do Sul,1,0,1.4348157487553448,Industria
+4305454,Cidreira,1,0,1.4011663626414401,Servicos
+4311775,Maquiné,1,0,1.4010012191795127,Agropecuaria
+4323804,Xangri-lá,1,0,1.3981861180663402,Servicos
+4309100,Gramado,1,0,1.379662376655107,Servicos
+4304630,Capão da Canoa,1,0,1.3762989397781775,Servicos
+4300604,Alvorada,1,0,1.3762700805678931,Servicos
+4321436,Terra de Areia,1,0,1.3742828828550704,Servicos
+4314100,Passo Fundo,1,0,1.3673415570721392,Servicos
+4321451,Teutônia,1,0,1.364486098450805,Industria
+4301636,Balneário Pinhal,1,0,1.3606092566790498,Servicos
+4321501,Torres,1,0,1.3564061224355901,Servicos
+4316907,Santa Maria,1,0,1.3523152548367778,Servicos
+4310538,Itaara,1,0,1.344636786084396,Servicos
+4307559,Estação,1,0,1.34045761586211,Agropecuaria
+4314407,Pelotas,1,0,1.3399722102893006,Servicos
+4313508,Osório,1,0,1.3275749194433624,Servicos
+4304705,Carazinho,1,0,1.3118415983146852,Servicos
+4317608,Santo Antônio da Patrulha,1,0,1.3074573361581532,Industria
+4321667,Três Cachoeiras,1,0,1.2969608690109853,Servicos
+4321204,Taquara,1,0,1.2599412554599962,Servicos
+4323002,Viamão,1,0,1.2584023208336408,Servicos
+4301602,Bagé,1,0,1.241343150079826,Servicos
+4305207,Cerro Largo,1,0,1.2262907749455536,Servicos
+4304689,Capela de Santana,1,0,1.2199260355295736,Industria
+4318481,São José do Hortêncio,1,0,1.2090348074025363,Agropecuaria
+4306767,Eldorado do Sul,1,0,1.1949180542433735,Servicos
+4317509,Santo Ângelo,1,0,1.1743055425678326,Servicos
+4322707,Vera Cruz,1,0,1.1657974066607395,Servicos
+4308508,Frederico Westphalen,1,0,1.1440200976536021,Servicos
+4305439,Chuí,1,0,1.1401064222471702,Servicos

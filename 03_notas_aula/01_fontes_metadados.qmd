@@ -1,0 +1,44 @@
+---
+title: "Fontes de dados econômicos e metadados"
+subtitle: "Economia Aplicada e Dados Econômicos - Rio Grande do Sul"
+format:
+  html:
+    toc: true
+    number-sections: true
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+## Objetivos
+
+- Distinguir portais, APIs, pacotes e plataformas de visualização.
+- Identificar unidade geográfica, frequência e período de referência.
+- Avaliar metadados, revisões, dados ausentes e comparabilidade.
+- Documentar a origem e o tratamento das variáveis.
+
+## Fontes iniciais
+
+- [DataRS](https://data.rs.gov.br/index.php)
+- [API DataRS](https://integra.ped.rs.gov.br/api-details#api=dee-dados-hml&operation=agregacao-geogrfica)
+- [Pacote dataRS](https://github.com/fernandoilcruz/dataRS)
+- [Invest RS - RS em Dados](https://investrs.org.br/rs-em-dados/)
+- [RS em Dados](https://rsemdados.com.br/)
+
+## Exercício
+
+Escolha uma variável econômica e registre:
+
+1. Nome e definição;
+2. Fonte primária;
+3. Unidade de medida;
+4. Unidade geográfica;
+5. Frequência;
+6. Cobertura temporal;
+7. Disponibilidade de download/API;
+8. Limitações e quebras metodológicas.
+
+## Critério de qualidade
+
+Não combinar séries antes de verificar se conceito, unidade, geografia, frequência e período são compatíveis.

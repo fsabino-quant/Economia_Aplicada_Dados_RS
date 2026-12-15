@@ -1,0 +1,764 @@
+var_id,var_name,tema_1,tema_2,tema_3,tema_4,tema_5
+907,\Agricultura\Culturas permanentes\Abacate\Área colhida,Agricultura,Culturas permanentes,Abacate,Área colhida,NA
+908,\Agricultura\Culturas permanentes\Abacate\Quantidade produzida,Agricultura,Culturas permanentes,Abacate,Quantidade produzida,NA
+909,\Agricultura\Culturas permanentes\Abacate\Rendimento médio,Agricultura,Culturas permanentes,Abacate,Rendimento médio,NA
+910,\Agricultura\Culturas permanentes\Abacate\Valor da produção,Agricultura,Culturas permanentes,Abacate,Valor da produção,NA
+1686,\Agricultura\Culturas permanentes\Abacate\Área destinada à colheita,Agricultura,Culturas permanentes,Abacate,Área destinada à colheita,NA
+962,\Agricultura\Culturas permanentes\Azeitona\Área colhida,Agricultura,Culturas permanentes,Azeitona,Área colhida,NA
+963,\Agricultura\Culturas permanentes\Azeitona\Quantidade produzida,Agricultura,Culturas permanentes,Azeitona,Quantidade produzida,NA
+964,\Agricultura\Culturas permanentes\Azeitona\Rendimento médio,Agricultura,Culturas permanentes,Azeitona,Rendimento médio,NA
+965,\Agricultura\Culturas permanentes\Azeitona\Valor da produção,Agricultura,Culturas permanentes,Azeitona,Valor da produção,NA
+1687,\Agricultura\Culturas permanentes\Azeitona\Área destinada à colheita,Agricultura,Culturas permanentes,Azeitona,Área destinada à colheita,NA
+967,\Agricultura\Culturas permanentes\Banana\Área colhida,Agricultura,Culturas permanentes,Banana,Área colhida,NA
+968,\Agricultura\Culturas permanentes\Banana\Quantidade produzida,Agricultura,Culturas permanentes,Banana,Quantidade produzida,NA
+969,\Agricultura\Culturas permanentes\Banana\Rendimento médio,Agricultura,Culturas permanentes,Banana,Rendimento médio,NA
+970,\Agricultura\Culturas permanentes\Banana\Valor da produção,Agricultura,Culturas permanentes,Banana,Valor da produção,NA
+1688,\Agricultura\Culturas permanentes\Banana\Área destinada à colheita,Agricultura,Culturas permanentes,Banana,Área destinada à colheita,NA
+972,\Agricultura\Culturas permanentes\Caqui\Área colhida,Agricultura,Culturas permanentes,Caqui,Área colhida,NA
+973,\Agricultura\Culturas permanentes\Caqui\Quantidade produzida,Agricultura,Culturas permanentes,Caqui,Quantidade produzida,NA
+974,\Agricultura\Culturas permanentes\Caqui\Rendimento médio,Agricultura,Culturas permanentes,Caqui,Rendimento médio,NA
+975,\Agricultura\Culturas permanentes\Caqui\Valor da produção,Agricultura,Culturas permanentes,Caqui,Valor da produção,NA
+1689,\Agricultura\Culturas permanentes\Caqui\Área destinada à colheita,Agricultura,Culturas permanentes,Caqui,Área destinada à colheita,NA
+977,\Agricultura\Culturas permanentes\Erva mate\Área colhida,Agricultura,Culturas permanentes,Erva mate,Área colhida,NA
+978,\Agricultura\Culturas permanentes\Erva mate\Quantidade produzida,Agricultura,Culturas permanentes,Erva mate,Quantidade produzida,NA
+979,\Agricultura\Culturas permanentes\Erva mate\Rendimento médio,Agricultura,Culturas permanentes,Erva mate,Rendimento médio,NA
+980,\Agricultura\Culturas permanentes\Erva mate\Valor da produção,Agricultura,Culturas permanentes,Erva mate,Valor da produção,NA
+1690,\Agricultura\Culturas permanentes\Erva mate\Área destinada à colheita,Agricultura,Culturas permanentes,Erva mate,Área destinada à colheita,NA
+982,\Agricultura\Culturas permanentes\Figo\Área colhida,Agricultura,Culturas permanentes,Figo,Área colhida,NA
+983,\Agricultura\Culturas permanentes\Figo\Quantidade produzida,Agricultura,Culturas permanentes,Figo,Quantidade produzida,NA
+984,\Agricultura\Culturas permanentes\Figo\Rendimento médio,Agricultura,Culturas permanentes,Figo,Rendimento médio,NA
+985,\Agricultura\Culturas permanentes\Figo\Valor da produção,Agricultura,Culturas permanentes,Figo,Valor da produção,NA
+1691,\Agricultura\Culturas permanentes\Figo\Área destinada à colheita,Agricultura,Culturas permanentes,Figo,Área destinada à colheita,NA
+987,\Agricultura\Culturas permanentes\Goiaba\Área colhida,Agricultura,Culturas permanentes,Goiaba,Área colhida,NA
+988,\Agricultura\Culturas permanentes\Goiaba\Quantidade produzida,Agricultura,Culturas permanentes,Goiaba,Quantidade produzida,NA
+989,\Agricultura\Culturas permanentes\Goiaba\Rendimento médio,Agricultura,Culturas permanentes,Goiaba,Rendimento médio,NA
+990,\Agricultura\Culturas permanentes\Goiaba\Valor da produção,Agricultura,Culturas permanentes,Goiaba,Valor da produção,NA
+1692,\Agricultura\Culturas permanentes\Goiaba\Área destinada à colheita,Agricultura,Culturas permanentes,Goiaba,Área destinada à colheita,NA
+992,\Agricultura\Culturas permanentes\Laranja\Área colhida,Agricultura,Culturas permanentes,Laranja,Área colhida,NA
+993,\Agricultura\Culturas permanentes\Laranja\Quantidade produzida,Agricultura,Culturas permanentes,Laranja,Quantidade produzida,NA
+994,\Agricultura\Culturas permanentes\Laranja\Rendimento médio,Agricultura,Culturas permanentes,Laranja,Rendimento médio,NA
+995,\Agricultura\Culturas permanentes\Laranja\Valor da produção,Agricultura,Culturas permanentes,Laranja,Valor da produção,NA
+1693,\Agricultura\Culturas permanentes\Laranja\Área destinada à colheita,Agricultura,Culturas permanentes,Laranja,Área destinada à colheita,NA
+997,\Agricultura\Culturas permanentes\Limão\Área colhida,Agricultura,Culturas permanentes,Limão,Área colhida,NA
+998,\Agricultura\Culturas permanentes\Limão\Quantidade produzida,Agricultura,Culturas permanentes,Limão,Quantidade produzida,NA
+999,\Agricultura\Culturas permanentes\Limão\Rendimento médio,Agricultura,Culturas permanentes,Limão,Rendimento médio,NA
+1000,\Agricultura\Culturas permanentes\Limão\Valor da produção,Agricultura,Culturas permanentes,Limão,Valor da produção,NA
+1694,\Agricultura\Culturas permanentes\Limão\Área destinada à colheita,Agricultura,Culturas permanentes,Limão,Área destinada à colheita,NA
+917,\Agricultura\Culturas permanentes\Mamão\Área colhida,Agricultura,Culturas permanentes,Mamão,Área colhida,NA
+918,\Agricultura\Culturas permanentes\Mamão\Quantidade produzida,Agricultura,Culturas permanentes,Mamão,Quantidade produzida,NA
+919,\Agricultura\Culturas permanentes\Mamão\Rendimento médio,Agricultura,Culturas permanentes,Mamão,Rendimento médio,NA
+920,\Agricultura\Culturas permanentes\Mamão\Valor da produção,Agricultura,Culturas permanentes,Mamão,Valor da produção,NA
+1696,\Agricultura\Culturas permanentes\Mamão\Área destinada à colheita,Agricultura,Culturas permanentes,Mamão,Área destinada à colheita,NA
+922,\Agricultura\Culturas permanentes\Manga\Área colhida,Agricultura,Culturas permanentes,Manga,Área colhida,NA
+923,\Agricultura\Culturas permanentes\Manga\Quantidade produzida,Agricultura,Culturas permanentes,Manga,Quantidade produzida,NA
+924,\Agricultura\Culturas permanentes\Manga\Rendimento médio,Agricultura,Culturas permanentes,Manga,Rendimento médio,NA
+925,\Agricultura\Culturas permanentes\Manga\Valor da produção,Agricultura,Culturas permanentes,Manga,Valor da produção,NA
+1697,\Agricultura\Culturas permanentes\Manga\Área destinada à colheita,Agricultura,Culturas permanentes,Manga,Área destinada à colheita,NA
+1699,\Agricultura\Culturas permanentes\Maracujá\Área colhida,Agricultura,Culturas permanentes,Maracujá,Área colhida,NA
+1700,\Agricultura\Culturas permanentes\Maracujá\Área destinada à colheita,Agricultura,Culturas permanentes,Maracujá,Área destinada à colheita,NA
+1701,\Agricultura\Culturas permanentes\Maracujá\Quantidade produzida,Agricultura,Culturas permanentes,Maracujá,Quantidade produzida,NA
+1702,\Agricultura\Culturas permanentes\Maracujá\Valor da produção,Agricultura,Culturas permanentes,Maracujá,Valor da produção,NA
+2346,\Agricultura\Culturas permanentes\Maracujá\Rendimento médio,Agricultura,Culturas permanentes,Maracujá,Rendimento médio,NA
+927,\Agricultura\Culturas permanentes\Marmelo\Área colhida,Agricultura,Culturas permanentes,Marmelo,Área colhida,NA
+928,\Agricultura\Culturas permanentes\Marmelo\Quantidade produzida,Agricultura,Culturas permanentes,Marmelo,Quantidade produzida,NA
+929,\Agricultura\Culturas permanentes\Marmelo\Rendimento médio,Agricultura,Culturas permanentes,Marmelo,Rendimento médio,NA
+930,\Agricultura\Culturas permanentes\Marmelo\Valor da produção,Agricultura,Culturas permanentes,Marmelo,Valor da produção,NA
+1703,\Agricultura\Culturas permanentes\Marmelo\Área destinada à colheita,Agricultura,Culturas permanentes,Marmelo,Área destinada à colheita,NA
+912,\Agricultura\Culturas permanentes\Maçã\Área colhida,Agricultura,Culturas permanentes,Maçã,Área colhida,NA
+913,\Agricultura\Culturas permanentes\Maçã\Quantidade produzida,Agricultura,Culturas permanentes,Maçã,Quantidade produzida,NA
+914,\Agricultura\Culturas permanentes\Maçã\Rendimento médio,Agricultura,Culturas permanentes,Maçã,Rendimento médio,NA
+915,\Agricultura\Culturas permanentes\Maçã\Valor da produção,Agricultura,Culturas permanentes,Maçã,Valor da produção,NA
+1695,\Agricultura\Culturas permanentes\Maçã\Área destinada à colheita,Agricultura,Culturas permanentes,Maçã,Área destinada à colheita,NA
+932,\Agricultura\Culturas permanentes\Noz\Área colhida,Agricultura,Culturas permanentes,Noz,Área colhida,NA
+933,\Agricultura\Culturas permanentes\Noz\Quantidade produzida,Agricultura,Culturas permanentes,Noz,Quantidade produzida,NA
+934,\Agricultura\Culturas permanentes\Noz\Rendimento médio,Agricultura,Culturas permanentes,Noz,Rendimento médio,NA
+935,\Agricultura\Culturas permanentes\Noz\Valor da produção,Agricultura,Culturas permanentes,Noz,Valor da produção,NA
+1704,\Agricultura\Culturas permanentes\Noz\Área destinada à colheita,Agricultura,Culturas permanentes,Noz,Área destinada à colheita,NA
+1706,\Agricultura\Culturas permanentes\Palmito\Área colhida,Agricultura,Culturas permanentes,Palmito,Área colhida,NA
+1707,\Agricultura\Culturas permanentes\Palmito\Área destinada à colheita,Agricultura,Culturas permanentes,Palmito,Área destinada à colheita,NA
+1708,\Agricultura\Culturas permanentes\Palmito\Quantidade produzida,Agricultura,Culturas permanentes,Palmito,Quantidade produzida,NA
+1709,\Agricultura\Culturas permanentes\Palmito\Valor da produção,Agricultura,Culturas permanentes,Palmito,Valor da produção,NA
+2348,\Agricultura\Culturas permanentes\Palmito\Rendimento médio,Agricultura,Culturas permanentes,Palmito,Rendimento médio,NA
+937,\Agricultura\Culturas permanentes\Pera\Área colhida,Agricultura,Culturas permanentes,Pera,Área colhida,NA
+938,\Agricultura\Culturas permanentes\Pera\Quantidade produzida,Agricultura,Culturas permanentes,Pera,Quantidade produzida,NA
+939,\Agricultura\Culturas permanentes\Pera\Rendimento médio,Agricultura,Culturas permanentes,Pera,Rendimento médio,NA
+940,\Agricultura\Culturas permanentes\Pera\Valor da produção,Agricultura,Culturas permanentes,Pera,Valor da produção,NA
+1710,\Agricultura\Culturas permanentes\Pera\Área destinada à colheita,Agricultura,Culturas permanentes,Pera,Área destinada à colheita,NA
+942,\Agricultura\Culturas permanentes\Pêssego\Área colhida,Agricultura,Culturas permanentes,Pêssego,Área colhida,NA
+943,\Agricultura\Culturas permanentes\Pêssego\Quantidade produzida,Agricultura,Culturas permanentes,Pêssego,Quantidade produzida,NA
+944,\Agricultura\Culturas permanentes\Pêssego\Rendimento médio,Agricultura,Culturas permanentes,Pêssego,Rendimento médio,NA
+945,\Agricultura\Culturas permanentes\Pêssego\Valor da produção,Agricultura,Culturas permanentes,Pêssego,Valor da produção,NA
+1711,\Agricultura\Culturas permanentes\Pêssego\Área destinada à colheita,Agricultura,Culturas permanentes,Pêssego,Área destinada à colheita,NA
+947,\Agricultura\Culturas permanentes\Tangerina\Área colhida,Agricultura,Culturas permanentes,Tangerina,Área colhida,NA
+948,\Agricultura\Culturas permanentes\Tangerina\Quantidade produzida,Agricultura,Culturas permanentes,Tangerina,Quantidade produzida,NA
+949,\Agricultura\Culturas permanentes\Tangerina\Rendimento médio,Agricultura,Culturas permanentes,Tangerina,Rendimento médio,NA
+950,\Agricultura\Culturas permanentes\Tangerina\Valor da produção,Agricultura,Culturas permanentes,Tangerina,Valor da produção,NA
+1712,\Agricultura\Culturas permanentes\Tangerina\Área destinada à colheita,Agricultura,Culturas permanentes,Tangerina,Área destinada à colheita,NA
+952,\Agricultura\Culturas permanentes\Tungue\Área colhida,Agricultura,Culturas permanentes,Tungue,Área colhida,NA
+953,\Agricultura\Culturas permanentes\Tungue\Quantidade produzida,Agricultura,Culturas permanentes,Tungue,Quantidade produzida,NA
+954,\Agricultura\Culturas permanentes\Tungue\Rendimento médio,Agricultura,Culturas permanentes,Tungue,Rendimento médio,NA
+955,\Agricultura\Culturas permanentes\Tungue\Valor da produção,Agricultura,Culturas permanentes,Tungue,Valor da produção,NA
+1713,\Agricultura\Culturas permanentes\Tungue\Área destinada à colheita,Agricultura,Culturas permanentes,Tungue,Área destinada à colheita,NA
+957,\Agricultura\Culturas permanentes\Uva\Área colhida,Agricultura,Culturas permanentes,Uva,Área colhida,NA
+958,\Agricultura\Culturas permanentes\Uva\Quantidade produzida,Agricultura,Culturas permanentes,Uva,Quantidade produzida,NA
+959,\Agricultura\Culturas permanentes\Uva\Rendimento médio,Agricultura,Culturas permanentes,Uva,Rendimento médio,NA
+960,\Agricultura\Culturas permanentes\Uva\Valor da produção,Agricultura,Culturas permanentes,Uva,Valor da produção,NA
+1714,\Agricultura\Culturas permanentes\Uva\Área destinada à colheita,Agricultura,Culturas permanentes,Uva,Área destinada à colheita,NA
+1046,\Agricultura\Culturas temporárias\Abacaxi\Área colhida,Agricultura,Culturas temporárias,Abacaxi,Área colhida,NA
+1047,\Agricultura\Culturas temporárias\Abacaxi\Quantidade produzida,Agricultura,Culturas temporárias,Abacaxi,Quantidade produzida,NA
+1048,\Agricultura\Culturas temporárias\Abacaxi\Rendimento médio,Agricultura,Culturas temporárias,Abacaxi,Rendimento médio,NA
+1049,\Agricultura\Culturas temporárias\Abacaxi\Valor da produção,Agricultura,Culturas temporárias,Abacaxi,Valor da produção,NA
+1715,\Agricultura\Culturas temporárias\Abacaxi\Área plantada,Agricultura,Culturas temporárias,Abacaxi,Área plantada,NA
+9563,\Agricultura\Culturas temporárias\Alface\Área colhida,Agricultura,Culturas temporárias,Alface,Área colhida,NA
+9564,\Agricultura\Culturas temporárias\Alface\Quantidade produzida,Agricultura,Culturas temporárias,Alface,Quantidade produzida,NA
+9565,\Agricultura\Culturas temporárias\Alface\Rendimento médio,Agricultura,Culturas temporárias,Alface,Rendimento médio,NA
+9566,\Agricultura\Culturas temporárias\Alface\Valor da produção,Agricultura,Culturas temporárias,Alface,Valor da produção,NA
+9567,\Agricultura\Culturas temporárias\Alface\Área plantada,Agricultura,Culturas temporárias,Alface,Área plantada,NA
+1101,\Agricultura\Culturas temporárias\Alho\Área colhida,Agricultura,Culturas temporárias,Alho,Área colhida,NA
+1102,\Agricultura\Culturas temporárias\Alho\Quantidade produzida,Agricultura,Culturas temporárias,Alho,Quantidade produzida,NA
+1103,\Agricultura\Culturas temporárias\Alho\Rendimento médio,Agricultura,Culturas temporárias,Alho,Rendimento médio,NA
+1104,\Agricultura\Culturas temporárias\Alho\Valor da produção,Agricultura,Culturas temporárias,Alho,Valor da produção,NA
+1716,\Agricultura\Culturas temporárias\Alho\Área plantada,Agricultura,Culturas temporárias,Alho,Área plantada,NA
+1131,\Agricultura\Culturas temporárias\Amendoim\Área colhida,Agricultura,Culturas temporárias,Amendoim,Área colhida,NA
+1132,\Agricultura\Culturas temporárias\Amendoim\Quantidade produzida,Agricultura,Culturas temporárias,Amendoim,Quantidade produzida,NA
+1133,\Agricultura\Culturas temporárias\Amendoim\Rendimento médio,Agricultura,Culturas temporárias,Amendoim,Rendimento médio,NA
+1134,\Agricultura\Culturas temporárias\Amendoim\Valor da produção,Agricultura,Culturas temporárias,Amendoim,Valor da produção,NA
+1717,\Agricultura\Culturas temporárias\Amendoim\Área plantada,Agricultura,Culturas temporárias,Amendoim,Área plantada,NA
+1136,\Agricultura\Culturas temporárias\Arroz\Área colhida,Agricultura,Culturas temporárias,Arroz,Área colhida,NA
+1137,\Agricultura\Culturas temporárias\Arroz\Quantidade produzida,Agricultura,Culturas temporárias,Arroz,Quantidade produzida,NA
+1138,\Agricultura\Culturas temporárias\Arroz\Rendimento médio,Agricultura,Culturas temporárias,Arroz,Rendimento médio,NA
+1139,\Agricultura\Culturas temporárias\Arroz\Valor da produção,Agricultura,Culturas temporárias,Arroz,Valor da produção,NA
+1718,\Agricultura\Culturas temporárias\Arroz\Área plantada,Agricultura,Culturas temporárias,Arroz,Área plantada,NA
+1141,\Agricultura\Culturas temporárias\Aveia\Área colhida,Agricultura,Culturas temporárias,Aveia,Área colhida,NA
+1142,\Agricultura\Culturas temporárias\Aveia\Quantidade produzida,Agricultura,Culturas temporárias,Aveia,Quantidade produzida,NA
+1143,\Agricultura\Culturas temporárias\Aveia\Rendimento médio,Agricultura,Culturas temporárias,Aveia,Rendimento médio,NA
+1144,\Agricultura\Culturas temporárias\Aveia\Valor da produção,Agricultura,Culturas temporárias,Aveia,Valor da produção,NA
+1719,\Agricultura\Culturas temporárias\Aveia\Área plantada,Agricultura,Culturas temporárias,Aveia,Área plantada,NA
+1146,\Agricultura\Culturas temporárias\Batata doce\Área colhida,Agricultura,Culturas temporárias,Batata doce,Área colhida,NA
+1147,\Agricultura\Culturas temporárias\Batata doce\Quantidade produzida,Agricultura,Culturas temporárias,Batata doce,Quantidade produzida,NA
+1148,\Agricultura\Culturas temporárias\Batata doce\Rendimento médio,Agricultura,Culturas temporárias,Batata doce,Rendimento médio,NA
+1149,\Agricultura\Culturas temporárias\Batata doce\Valor da produção,Agricultura,Culturas temporárias,Batata doce,Valor da produção,NA
+1720,\Agricultura\Culturas temporárias\Batata doce\Área plantada,Agricultura,Culturas temporárias,Batata doce,Área plantada,NA
+1151,\Agricultura\Culturas temporárias\Batata inglesa\Área colhida,Agricultura,Culturas temporárias,Batata inglesa,Área colhida,NA
+1156,\Agricultura\Culturas temporárias\Batata inglesa\Quantidade produzida,Agricultura,Culturas temporárias,Batata inglesa,Quantidade produzida,NA
+1157,\Agricultura\Culturas temporárias\Batata inglesa\Rendimento médio,Agricultura,Culturas temporárias,Batata inglesa,Rendimento médio,NA
+1158,\Agricultura\Culturas temporárias\Batata inglesa\Valor da produção,Agricultura,Culturas temporárias,Batata inglesa,Valor da produção,NA
+1721,\Agricultura\Culturas temporárias\Batata inglesa\Área plantada,Agricultura,Culturas temporárias,Batata inglesa,Área plantada,NA
+1160,\Agricultura\Culturas temporárias\Cana de açúcar\Área colhida,Agricultura,Culturas temporárias,Cana de açúcar,Área colhida,NA
+1161,\Agricultura\Culturas temporárias\Cana de açúcar\Quantidade produzida,Agricultura,Culturas temporárias,Cana de açúcar,Quantidade produzida,NA
+1162,\Agricultura\Culturas temporárias\Cana de açúcar\Rendimento médio,Agricultura,Culturas temporárias,Cana de açúcar,Rendimento médio,NA
+1163,\Agricultura\Culturas temporárias\Cana de açúcar\Valor da produção,Agricultura,Culturas temporárias,Cana de açúcar,Valor da produção,NA
+1722,\Agricultura\Culturas temporárias\Cana de açúcar\Área plantada,Agricultura,Culturas temporárias,Cana de açúcar,Área plantada,NA
+9598,\Agricultura\Culturas temporárias\Canola\Área colhida,Agricultura,Culturas temporárias,Canola,Área colhida,NA
+9599,\Agricultura\Culturas temporárias\Canola\Quantidade produzida,Agricultura,Culturas temporárias,Canola,Quantidade produzida,NA
+9600,\Agricultura\Culturas temporárias\Canola\Rendimento médio,Agricultura,Culturas temporárias,Canola,Rendimento médio,NA
+9601,\Agricultura\Culturas temporárias\Canola\Valor da produção,Agricultura,Culturas temporárias,Canola,Valor da produção,NA
+9602,\Agricultura\Culturas temporárias\Canola\Área plantada,Agricultura,Culturas temporárias,Canola,Área plantada,NA
+1165,\Agricultura\Culturas temporárias\Cebola\Área colhida,Agricultura,Culturas temporárias,Cebola,Área colhida,NA
+1166,\Agricultura\Culturas temporárias\Cebola\Quantidade produzida,Agricultura,Culturas temporárias,Cebola,Quantidade produzida,NA
+1167,\Agricultura\Culturas temporárias\Cebola\Rendimento médio,Agricultura,Culturas temporárias,Cebola,Rendimento médio,NA
+1168,\Agricultura\Culturas temporárias\Cebola\Valor da produção,Agricultura,Culturas temporárias,Cebola,Valor da produção,NA
+1723,\Agricultura\Culturas temporárias\Cebola\Área plantada,Agricultura,Culturas temporárias,Cebola,Área plantada,NA
+9593,\Agricultura\Culturas temporárias\Cenoura\Área colhida,Agricultura,Culturas temporárias,Cenoura,Área colhida,NA
+9594,\Agricultura\Culturas temporárias\Cenoura\Quantidade produzida,Agricultura,Culturas temporárias,Cenoura,Quantidade produzida,NA
+9595,\Agricultura\Culturas temporárias\Cenoura\Rendimento médio,Agricultura,Culturas temporárias,Cenoura,Rendimento médio,NA
+9596,\Agricultura\Culturas temporárias\Cenoura\Valor da produção,Agricultura,Culturas temporárias,Cenoura,Valor da produção,NA
+9597,\Agricultura\Culturas temporárias\Cenoura\Área plantada,Agricultura,Culturas temporárias,Cenoura,Área plantada,NA
+1051,\Agricultura\Culturas temporárias\Centeio\Área colhida,Agricultura,Culturas temporárias,Centeio,Área colhida,NA
+1052,\Agricultura\Culturas temporárias\Centeio\Quantidade produzida,Agricultura,Culturas temporárias,Centeio,Quantidade produzida,NA
+1053,\Agricultura\Culturas temporárias\Centeio\Rendimento médio,Agricultura,Culturas temporárias,Centeio,Rendimento médio,NA
+1054,\Agricultura\Culturas temporárias\Centeio\Valor da produção,Agricultura,Culturas temporárias,Centeio,Valor da produção,NA
+1724,\Agricultura\Culturas temporárias\Centeio\Área plantada,Agricultura,Culturas temporárias,Centeio,Área plantada,NA
+1056,\Agricultura\Culturas temporárias\Cevada\Área colhida,Agricultura,Culturas temporárias,Cevada,Área colhida,NA
+1057,\Agricultura\Culturas temporárias\Cevada\Quantidade produzida,Agricultura,Culturas temporárias,Cevada,Quantidade produzida,NA
+1058,\Agricultura\Culturas temporárias\Cevada\Rendimento médio,Agricultura,Culturas temporárias,Cevada,Rendimento médio,NA
+1059,\Agricultura\Culturas temporárias\Cevada\Valor da produção,Agricultura,Culturas temporárias,Cevada,Valor da produção,NA
+1725,\Agricultura\Culturas temporárias\Cevada\Área plantada,Agricultura,Culturas temporárias,Cevada,Área plantada,NA
+9583,\Agricultura\Culturas temporárias\Chuchu\Área colhida,Agricultura,Culturas temporárias,Chuchu,Área colhida,NA
+9584,\Agricultura\Culturas temporárias\Chuchu\Quantidade produzida,Agricultura,Culturas temporárias,Chuchu,Quantidade produzida,NA
+9585,\Agricultura\Culturas temporárias\Chuchu\Rendimento médio,Agricultura,Culturas temporárias,Chuchu,Rendimento médio,NA
+9586,\Agricultura\Culturas temporárias\Chuchu\Valor da produção,Agricultura,Culturas temporárias,Chuchu,Valor da produção,NA
+9587,\Agricultura\Culturas temporárias\Chuchu\Área plantada,Agricultura,Culturas temporárias,Chuchu,Área plantada,NA
+1061,\Agricultura\Culturas temporárias\Ervilha\Área colhida,Agricultura,Culturas temporárias,Ervilha,Área colhida,NA
+1062,\Agricultura\Culturas temporárias\Ervilha\Quantidade produzida,Agricultura,Culturas temporárias,Ervilha,Quantidade produzida,NA
+1063,\Agricultura\Culturas temporárias\Ervilha\Rendimento médio,Agricultura,Culturas temporárias,Ervilha,Rendimento médio,NA
+1064,\Agricultura\Culturas temporárias\Ervilha\Valor da produção,Agricultura,Culturas temporárias,Ervilha,Valor da produção,NA
+1726,\Agricultura\Culturas temporárias\Ervilha\Área plantada,Agricultura,Culturas temporárias,Ervilha,Área plantada,NA
+1066,\Agricultura\Culturas temporárias\Fava\Área colhida,Agricultura,Culturas temporárias,Fava,Área colhida,NA
+1067,\Agricultura\Culturas temporárias\Fava\Quantidade produzida,Agricultura,Culturas temporárias,Fava,Quantidade produzida,NA
+1068,\Agricultura\Culturas temporárias\Fava\Rendimento médio,Agricultura,Culturas temporárias,Fava,Rendimento médio,NA
+1069,\Agricultura\Culturas temporárias\Fava\Valor da produção,Agricultura,Culturas temporárias,Fava,Valor da produção,NA
+1727,\Agricultura\Culturas temporárias\Fava\Área plantada,Agricultura,Culturas temporárias,Fava,Área plantada,NA
+1071,\Agricultura\Culturas temporárias\Feijão\Área colhida,Agricultura,Culturas temporárias,Feijão,Área colhida,NA
+1072,\Agricultura\Culturas temporárias\Feijão\Quantidade produzida,Agricultura,Culturas temporárias,Feijão,Quantidade produzida,NA
+1073,\Agricultura\Culturas temporárias\Feijão\Rendimento médio,Agricultura,Culturas temporárias,Feijão,Rendimento médio,NA
+1074,\Agricultura\Culturas temporárias\Feijão\Valor da produção,Agricultura,Culturas temporárias,Feijão,Valor da produção,NA
+1728,\Agricultura\Culturas temporárias\Feijão\Área plantada,Agricultura,Culturas temporárias,Feijão,Área plantada,NA
+1076,\Agricultura\Culturas temporárias\Fumo\Área colhida,Agricultura,Culturas temporárias,Fumo,Área colhida,NA
+1077,\Agricultura\Culturas temporárias\Fumo\Quantidade produzida,Agricultura,Culturas temporárias,Fumo,Quantidade produzida,NA
+1078,\Agricultura\Culturas temporárias\Fumo\Rendimento médio,Agricultura,Culturas temporárias,Fumo,Rendimento médio,NA
+1079,\Agricultura\Culturas temporárias\Fumo\Valor da produção,Agricultura,Culturas temporárias,Fumo,Valor da produção,NA
+1729,\Agricultura\Culturas temporárias\Fumo\Área plantada,Agricultura,Culturas temporárias,Fumo,Área plantada,NA
+2951,\Agricultura\Culturas temporárias\Girassol\Área colhida,Agricultura,Culturas temporárias,Girassol,Área colhida,NA
+2953,\Agricultura\Culturas temporárias\Girassol\Área plantada,Agricultura,Culturas temporárias,Girassol,Área plantada,NA
+2955,\Agricultura\Culturas temporárias\Girassol\Quantidade produzida,Agricultura,Culturas temporárias,Girassol,Quantidade produzida,NA
+2957,\Agricultura\Culturas temporárias\Girassol\Rendimento médio,Agricultura,Culturas temporárias,Girassol,Rendimento médio,NA
+2959,\Agricultura\Culturas temporárias\Girassol\Valor da produção,Agricultura,Culturas temporárias,Girassol,Valor da produção,NA
+1081,\Agricultura\Culturas temporárias\Linho\Área colhida,Agricultura,Culturas temporárias,Linho,Área colhida,NA
+1082,\Agricultura\Culturas temporárias\Linho\Quantidade produzida,Agricultura,Culturas temporárias,Linho,Quantidade produzida,NA
+1083,\Agricultura\Culturas temporárias\Linho\Rendimento médio,Agricultura,Culturas temporárias,Linho,Rendimento médio,NA
+1084,\Agricultura\Culturas temporárias\Linho\Valor da produção,Agricultura,Culturas temporárias,Linho,Valor da produção,NA
+1730,\Agricultura\Culturas temporárias\Linho\Área plantada,Agricultura,Culturas temporárias,Linho,Área plantada,NA
+1732,\Agricultura\Culturas temporárias\Mamona\Área colhida,Agricultura,Culturas temporárias,Mamona,Área colhida,NA
+1733,\Agricultura\Culturas temporárias\Mamona\Área plantada,Agricultura,Culturas temporárias,Mamona,Área plantada,NA
+1734,\Agricultura\Culturas temporárias\Mamona\Quantidade produzida,Agricultura,Culturas temporárias,Mamona,Quantidade produzida,NA
+1735,\Agricultura\Culturas temporárias\Mamona\Valor da produção,Agricultura,Culturas temporárias,Mamona,Valor da produção,NA
+2350,\Agricultura\Culturas temporárias\Mamona\Rendimento médio,Agricultura,Culturas temporárias,Mamona,Rendimento médio,NA
+1086,\Agricultura\Culturas temporárias\Mandioca\Área colhida,Agricultura,Culturas temporárias,Mandioca,Área colhida,NA
+1087,\Agricultura\Culturas temporárias\Mandioca\Quantidade produzida,Agricultura,Culturas temporárias,Mandioca,Quantidade produzida,NA
+1088,\Agricultura\Culturas temporárias\Mandioca\Rendimento médio,Agricultura,Culturas temporárias,Mandioca,Rendimento médio,NA
+1089,\Agricultura\Culturas temporárias\Mandioca\Valor da produção,Agricultura,Culturas temporárias,Mandioca,Valor da produção,NA
+1736,\Agricultura\Culturas temporárias\Mandioca\Área plantada,Agricultura,Culturas temporárias,Mandioca,Área plantada,NA
+1091,\Agricultura\Culturas temporárias\Melancia\Área colhida,Agricultura,Culturas temporárias,Melancia,Área colhida,NA
+1092,\Agricultura\Culturas temporárias\Melancia\Quantidade produzida,Agricultura,Culturas temporárias,Melancia,Quantidade produzida,NA
+1093,\Agricultura\Culturas temporárias\Melancia\Rendimento médio,Agricultura,Culturas temporárias,Melancia,Rendimento médio,NA
+1094,\Agricultura\Culturas temporárias\Melancia\Valor da produção,Agricultura,Culturas temporárias,Melancia,Valor da produção,NA
+1737,\Agricultura\Culturas temporárias\Melancia\Área plantada,Agricultura,Culturas temporárias,Melancia,Área plantada,NA
+1096,\Agricultura\Culturas temporárias\Melão\Área colhida,Agricultura,Culturas temporárias,Melão,Área colhida,NA
+1097,\Agricultura\Culturas temporárias\Melão\Quantidade produzida,Agricultura,Culturas temporárias,Melão,Quantidade produzida,NA
+1098,\Agricultura\Culturas temporárias\Melão\Rendimento médio,Agricultura,Culturas temporárias,Melão,Rendimento médio,NA
+1099,\Agricultura\Culturas temporárias\Melão\Valor da produção,Agricultura,Culturas temporárias,Melão,Valor da produção,NA
+1738,\Agricultura\Culturas temporárias\Melão\Área plantada,Agricultura,Culturas temporárias,Melão,Área plantada,NA
+1106,\Agricultura\Culturas temporárias\Milho\Área colhida,Agricultura,Culturas temporárias,Milho,Área colhida,NA
+1107,\Agricultura\Culturas temporárias\Milho\Quantidade produzida,Agricultura,Culturas temporárias,Milho,Quantidade produzida,NA
+1108,\Agricultura\Culturas temporárias\Milho\Rendimento médio,Agricultura,Culturas temporárias,Milho,Rendimento médio,NA
+1109,\Agricultura\Culturas temporárias\Milho\Valor da produção,Agricultura,Culturas temporárias,Milho,Valor da produção,NA
+1739,\Agricultura\Culturas temporárias\Milho\Área plantada,Agricultura,Culturas temporárias,Milho,Área plantada,NA
+9573,\Agricultura\Culturas temporárias\Milho verde\Área colhida,Agricultura,Culturas temporárias,Milho verde,Área colhida,NA
+9574,\Agricultura\Culturas temporárias\Milho verde\Quantidade produzida,Agricultura,Culturas temporárias,Milho verde,Quantidade produzida,NA
+9575,\Agricultura\Culturas temporárias\Milho verde\Rendimento médio,Agricultura,Culturas temporárias,Milho verde,Rendimento médio,NA
+9576,\Agricultura\Culturas temporárias\Milho verde\Valor da produção,Agricultura,Culturas temporárias,Milho verde,Valor da produção,NA
+9577,\Agricultura\Culturas temporárias\Milho verde\Área plantada,Agricultura,Culturas temporárias,Milho verde,Área plantada,NA
+9578,\Agricultura\Culturas temporárias\Morango\Área colhida,Agricultura,Culturas temporárias,Morango,Área colhida,NA
+9579,\Agricultura\Culturas temporárias\Morango\Quantidade produzida,Agricultura,Culturas temporárias,Morango,Quantidade produzida,NA
+9580,\Agricultura\Culturas temporárias\Morango\Rendimento médio,Agricultura,Culturas temporárias,Morango,Rendimento médio,NA
+9581,\Agricultura\Culturas temporárias\Morango\Valor da produção,Agricultura,Culturas temporárias,Morango,Valor da produção,NA
+9582,\Agricultura\Culturas temporárias\Morango\Área plantada,Agricultura,Culturas temporárias,Morango,Área plantada,NA
+9568,\Agricultura\Culturas temporárias\Pimentão\Área colhida,Agricultura,Culturas temporárias,Pimentão,Área colhida,NA
+9569,\Agricultura\Culturas temporárias\Pimentão\Quantidade produzida,Agricultura,Culturas temporárias,Pimentão,Quantidade produzida,NA
+9570,\Agricultura\Culturas temporárias\Pimentão\Rendimento médio,Agricultura,Culturas temporárias,Pimentão,Rendimento médio,NA
+9571,\Agricultura\Culturas temporárias\Pimentão\Valor da produção,Agricultura,Culturas temporárias,Pimentão,Valor da produção,NA
+9572,\Agricultura\Culturas temporárias\Pimentão\Área plantada,Agricultura,Culturas temporárias,Pimentão,Área plantada,NA
+9588,\Agricultura\Culturas temporárias\Repolho\Área colhida,Agricultura,Culturas temporárias,Repolho,Área colhida,NA
+9589,\Agricultura\Culturas temporárias\Repolho\Quantidade produzida,Agricultura,Culturas temporárias,Repolho,Quantidade produzida,NA
+9590,\Agricultura\Culturas temporárias\Repolho\Rendimento médio,Agricultura,Culturas temporárias,Repolho,Rendimento médio,NA
+9591,\Agricultura\Culturas temporárias\Repolho\Valor da produção,Agricultura,Culturas temporárias,Repolho,Valor da produção,NA
+9592,\Agricultura\Culturas temporárias\Repolho\Área plantada,Agricultura,Culturas temporárias,Repolho,Área plantada,NA
+1111,\Agricultura\Culturas temporárias\Soja\Área colhida,Agricultura,Culturas temporárias,Soja,Área colhida,NA
+1112,\Agricultura\Culturas temporárias\Soja\Quantidade produzida,Agricultura,Culturas temporárias,Soja,Quantidade produzida,NA
+1113,\Agricultura\Culturas temporárias\Soja\Rendimento médio,Agricultura,Culturas temporárias,Soja,Rendimento médio,NA
+1114,\Agricultura\Culturas temporárias\Soja\Valor da produção,Agricultura,Culturas temporárias,Soja,Valor da produção,NA
+1740,\Agricultura\Culturas temporárias\Soja\Área plantada,Agricultura,Culturas temporárias,Soja,Área plantada,NA
+1116,\Agricultura\Culturas temporárias\Sorgo\Área colhida,Agricultura,Culturas temporárias,Sorgo,Área colhida,NA
+1117,\Agricultura\Culturas temporárias\Sorgo\Quantidade produzida,Agricultura,Culturas temporárias,Sorgo,Quantidade produzida,NA
+1118,\Agricultura\Culturas temporárias\Sorgo\Rendimento médio,Agricultura,Culturas temporárias,Sorgo,Rendimento médio,NA
+1119,\Agricultura\Culturas temporárias\Sorgo\Valor da produção,Agricultura,Culturas temporárias,Sorgo,Valor da produção,NA
+1741,\Agricultura\Culturas temporárias\Sorgo\Área plantada,Agricultura,Culturas temporárias,Sorgo,Área plantada,NA
+1121,\Agricultura\Culturas temporárias\Tomate\Área colhida,Agricultura,Culturas temporárias,Tomate,Área colhida,NA
+1122,\Agricultura\Culturas temporárias\Tomate\Quantidade produzida,Agricultura,Culturas temporárias,Tomate,Quantidade produzida,NA
+1123,\Agricultura\Culturas temporárias\Tomate\Rendimento médio,Agricultura,Culturas temporárias,Tomate,Rendimento médio,NA
+1124,\Agricultura\Culturas temporárias\Tomate\Valor da produção,Agricultura,Culturas temporárias,Tomate,Valor da produção,NA
+1742,\Agricultura\Culturas temporárias\Tomate\Área plantada,Agricultura,Culturas temporárias,Tomate,Área plantada,NA
+1126,\Agricultura\Culturas temporárias\Trigo\Área colhida,Agricultura,Culturas temporárias,Trigo,Área colhida,NA
+1127,\Agricultura\Culturas temporárias\Trigo\Quantidade produzida,Agricultura,Culturas temporárias,Trigo,Quantidade produzida,NA
+1128,\Agricultura\Culturas temporárias\Trigo\Rendimento médio,Agricultura,Culturas temporárias,Trigo,Rendimento médio,NA
+1129,\Agricultura\Culturas temporárias\Trigo\Valor da produção,Agricultura,Culturas temporárias,Trigo,Valor da produção,NA
+1743,\Agricultura\Culturas temporárias\Trigo\Área plantada,Agricultura,Culturas temporárias,Trigo,Área plantada,NA
+2963,\Agricultura\Culturas temporárias\Triticale\Área colhida,Agricultura,Culturas temporárias,Triticale,Área colhida,NA
+2965,\Agricultura\Culturas temporárias\Triticale\Área plantada,Agricultura,Culturas temporárias,Triticale,Área plantada,NA
+2967,\Agricultura\Culturas temporárias\Triticale\Quantidade produzida,Agricultura,Culturas temporárias,Triticale,Quantidade produzida,NA
+2969,\Agricultura\Culturas temporárias\Triticale\Rendimento médio,Agricultura,Culturas temporárias,Triticale,Rendimento médio,NA
+2971,\Agricultura\Culturas temporárias\Triticale\Valor da produção,Agricultura,Culturas temporárias,Triticale,Valor da produção,NA
+4793,\Comércio\Vendas de combustíveis\Asfalto,Comércio,Vendas de combustíveis,Asfalto,NA,NA
+2422,\Comércio\Vendas de combustíveis\Etanol,Comércio,Vendas de combustíveis,Etanol,NA,NA
+4796,\Comércio\Vendas de combustíveis\GLP\Até P13,Comércio,Vendas de combustíveis,GLP,Até P13,NA
+4797,\Comércio\Vendas de combustíveis\GLP\Outros,Comércio,Vendas de combustíveis,GLP,Outros,NA
+4801,\Comércio\Vendas de combustíveis\GLP\GLP,Comércio,Vendas de combustíveis,GLP,GLP,NA
+2424,\Comércio\Vendas de combustíveis\Gasolina automotiva,Comércio,Vendas de combustíveis,Gasolina automotiva,NA,NA
+4794,\Comércio\Vendas de combustíveis\Gasolina de aviação,Comércio,Vendas de combustíveis,Gasolina de aviação,NA,NA
+4799,\Comércio\Vendas de combustíveis\Querosene de aviação,Comércio,Vendas de combustíveis,Querosene de aviação,NA,NA
+4800,\Comércio\Vendas de combustíveis\Querosene iluminante,Comércio,Vendas de combustíveis,Querosene iluminante,NA,NA
+4798,\Comércio\Vendas de combustíveis\Óleo combustível,Comércio,Vendas de combustíveis,Óleo combustível,NA,NA
+2126,\Comércio\Vendas de combustíveis\Óleo diesel,Comércio,Vendas de combustíveis,Óleo diesel,NA,NA
+1755,\Contabilidade Social\Série 1985 a 1998\PIB,Contabilidade Social,Série 1985 a 1998,PIB,NA,NA
+1756,\Contabilidade Social\Série 1985 a 1998\Valor adicionado bruto a preços básicos\Total,Contabilidade Social,Série 1985 a 1998,Valor adicionado bruto a preços básicos,Total,NA
+1757,\Contabilidade Social\Série 1985 a 1998\Valor adicionado bruto a preços básicos\Agropecuária,Contabilidade Social,Série 1985 a 1998,Valor adicionado bruto a preços básicos,Agropecuária,NA
+1758,\Contabilidade Social\Série 1985 a 1998\Valor adicionado bruto a preços básicos\Indústria,Contabilidade Social,Série 1985 a 1998,Valor adicionado bruto a preços básicos,Indústria,NA
+1759,\Contabilidade Social\Série 1985 a 1998\Valor adicionado bruto a preços básicos\Comércio,Contabilidade Social,Série 1985 a 1998,Valor adicionado bruto a preços básicos,Comércio,NA
+1760,\Contabilidade Social\Série 1985 a 1998\Valor adicionado bruto a preços básicos\Total dos serviços,Contabilidade Social,Série 1985 a 1998,Valor adicionado bruto a preços básicos,Total dos serviços,NA
+1761,\Contabilidade Social\Série 1985 a 1998\Valor adicionado bruto a preços básicos\Demais serviços,Contabilidade Social,Série 1985 a 1998,Valor adicionado bruto a preços básicos,Demais serviços,NA
+3001,\Contabilidade Social\Série 1999 a 2001\Impostos,Contabilidade Social,Série 1999 a 2001,Impostos,NA,NA
+2979,\Contabilidade Social\Série 1999 a 2001\PIB,Contabilidade Social,Série 1999 a 2001,PIB,NA,NA
+2985,\Contabilidade Social\Série 1999 a 2001\Valor adicionado bruto a preços básicos\Agropecuária,Contabilidade Social,Série 1999 a 2001,Valor adicionado bruto a preços básicos,Agropecuária,NA
+2987,\Contabilidade Social\Série 1999 a 2001\Valor adicionado bruto a preços básicos\Indústria,Contabilidade Social,Série 1999 a 2001,Valor adicionado bruto a preços básicos,Indústria,NA
+2991,\Contabilidade Social\Série 1999 a 2001\Valor adicionado bruto a preços básicos\Serviços\Administração pública,Contabilidade Social,Série 1999 a 2001,Valor adicionado bruto a preços básicos,Serviços,Administração pública
+2993,\Contabilidade Social\Série 1999 a 2001\Valor adicionado bruto a preços básicos\Serviços\Total,Contabilidade Social,Série 1999 a 2001,Valor adicionado bruto a preços básicos,Serviços,Total
+2999,\Contabilidade Social\Série 1999 a 2001\Valor adicionado bruto a preços básicos\Total,Contabilidade Social,Série 1999 a 2001,Valor adicionado bruto a preços básicos,Total,NA
+4573,\Contabilidade Social\Série 2002 em diante\PIB\Impostos,Contabilidade Social,Série 2002 em diante,PIB,Impostos,NA
+4581,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Agropecuária,Contabilidade Social,Série 2002 em diante,PIB,Valor adicionado bruto a preços básicos,Agropecuária
+4583,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Indústria,Contabilidade Social,Série 2002 em diante,PIB,Valor adicionado bruto a preços básicos,Indústria
+4587,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Total,Contabilidade Social,Série 2002 em diante,PIB,Valor adicionado bruto a preços básicos,Total
+4589,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Serviços\Administração pública,Contabilidade Social,Série 2002 em diante,PIB,Valor adicionado bruto a preços básicos,Serviços
+4591,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Serviços\Outros serviços,Contabilidade Social,Série 2002 em diante,PIB,Valor adicionado bruto a preços básicos,Serviços
+4603,\Contabilidade Social\Série 2002 em diante\PIB\Total,Contabilidade Social,Série 2002 em diante,PIB,Total,NA
+4947,\Contabilidade Social\Série 2002 em diante\PIB\Valor adicionado bruto a preços básicos\Serviços\Total,Contabilidade Social,Série 2002 em diante,PIB,Valor adicionado bruto a preços básicos,Serviços
+4577,\Contabilidade Social\Série 2002 em diante\PIB per capita,Contabilidade Social,Série 2002 em diante,PIB per capita,NA,NA
+2218,\Demografia\Densidade demográfica,Demografia,Densidade demográfica,NA,NA,NA
+2482,\Demografia\Expectativa de vida ao nascer,Demografia,Expectativa de vida ao nascer,NA,NA,NA
+4958,\Demografia\Mortalidade\Doenças crônicas não transmissíveis (30 a 69 anos)\Taxa de óbitos prematuros,Demografia,Mortalidade,Doenças crônicas não transmissíveis (30 a 69 anos),Taxa de óbitos prematuros,NA
+4959,\Demografia\Mortalidade\Doenças crônicas não transmissíveis (30 a 69 anos)\Neoplasias,Demografia,Mortalidade,Doenças crônicas não transmissíveis (30 a 69 anos),Neoplasias,NA
+4960,\Demografia\Mortalidade\Doenças crônicas não transmissíveis (30 a 69 anos)\Cardiovasculares,Demografia,Mortalidade,Doenças crônicas não transmissíveis (30 a 69 anos),Cardiovasculares,NA
+4961,\Demografia\Mortalidade\Doenças crônicas não transmissíveis (30 a 69 anos)\Respiratórias,Demografia,Mortalidade,Doenças crônicas não transmissíveis (30 a 69 anos),Respiratórias,NA
+4962,\Demografia\Mortalidade\Doenças crônicas não transmissíveis (30 a 69 anos)\Diabetes,Demografia,Mortalidade,Doenças crônicas não transmissíveis (30 a 69 anos),Diabetes,NA
+4982,\Demografia\Mortalidade\Doenças crônicas não transmissíveis (30 a 69 anos)\Total,Demografia,Mortalidade,Doenças crônicas não transmissíveis (30 a 69 anos),Total,NA
+707,\Demografia\Mortalidade\Faixa etária\Total,Demografia,Mortalidade,Faixa etária,Total,NA
+1763,\Demografia\Mortalidade\Faixa etária\< 01 ano,Demografia,Mortalidade,Faixa etária,< 01 ano,NA
+3243,\Demografia\Mortalidade\Faixa etária\de 01 a 04 anos,Demografia,Mortalidade,Faixa etária,de 01 a 04 anos,NA
+3249,\Demografia\Mortalidade\Faixa etária\de 05 a 09 anos,Demografia,Mortalidade,Faixa etária,de 05 a 09 anos,NA
+3255,\Demografia\Mortalidade\Faixa etária\de 10 a 14 anos,Demografia,Mortalidade,Faixa etária,de 10 a 14 anos,NA
+3261,\Demografia\Mortalidade\Faixa etária\de 15 a 19 anos,Demografia,Mortalidade,Faixa etária,de 15 a 19 anos,NA
+3267,\Demografia\Mortalidade\Faixa etária\de 20 a 24 anos,Demografia,Mortalidade,Faixa etária,de 20 a 24 anos,NA
+3273,\Demografia\Mortalidade\Faixa etária\de 25 a 29 anos,Demografia,Mortalidade,Faixa etária,de 25 a 29 anos,NA
+3279,\Demografia\Mortalidade\Faixa etária\de 30 a 34 anos,Demografia,Mortalidade,Faixa etária,de 30 a 34 anos,NA
+3285,\Demografia\Mortalidade\Faixa etária\de 35 a 39 anos,Demografia,Mortalidade,Faixa etária,de 35 a 39 anos,NA
+3291,\Demografia\Mortalidade\Faixa etária\de 40 a 44 anos,Demografia,Mortalidade,Faixa etária,de 40 a 44 anos,NA
+3297,\Demografia\Mortalidade\Faixa etária\de 45 a 49 anos,Demografia,Mortalidade,Faixa etária,de 45 a 49 anos,NA
+3303,\Demografia\Mortalidade\Faixa etária\de 50 a 54 anos,Demografia,Mortalidade,Faixa etária,de 50 a 54 anos,NA
+3309,\Demografia\Mortalidade\Faixa etária\de 55 a 59 anos,Demografia,Mortalidade,Faixa etária,de 55 a 59 anos,NA
+3315,\Demografia\Mortalidade\Faixa etária\de 60 a 64 anos,Demografia,Mortalidade,Faixa etária,de 60 a 64 anos,NA
+3321,\Demografia\Mortalidade\Faixa etária\de 65 a 69 anos,Demografia,Mortalidade,Faixa etária,de 65 a 69 anos,NA
+3327,\Demografia\Mortalidade\Faixa etária\de 70 a 74 anos,Demografia,Mortalidade,Faixa etária,de 70 a 74 anos,NA
+3333,\Demografia\Mortalidade\Faixa etária\de 75 a 79 anos,Demografia,Mortalidade,Faixa etária,de 75 a 79 anos,NA
+3339,\Demografia\Mortalidade\Faixa etária\de 80 anos e mais,Demografia,Mortalidade,Faixa etária,de 80 anos e mais,NA
+3235,\Demografia\Mortalidade\Feminino\< 01 ano,Demografia,Mortalidade,Feminino,< 01 ano,NA
+3239,\Demografia\Mortalidade\Feminino\Total,Demografia,Mortalidade,Feminino,Total,NA
+3245,\Demografia\Mortalidade\Feminino\de 01 a 04 anos,Demografia,Mortalidade,Feminino,de 01 a 04 anos,NA
+3251,\Demografia\Mortalidade\Feminino\de 05 a 09 anos,Demografia,Mortalidade,Feminino,de 05 a 09 anos,NA
+3257,\Demografia\Mortalidade\Feminino\de 10 a 14 anos,Demografia,Mortalidade,Feminino,de 10 a 14 anos,NA
+3263,\Demografia\Mortalidade\Feminino\de 15 a 19 anos,Demografia,Mortalidade,Feminino,de 15 a 19 anos,NA
+3269,\Demografia\Mortalidade\Feminino\de 20 a 24 anos,Demografia,Mortalidade,Feminino,de 20 a 24 anos,NA
+3275,\Demografia\Mortalidade\Feminino\de 25 a 29 anos,Demografia,Mortalidade,Feminino,de 25 a 29 anos,NA
+3281,\Demografia\Mortalidade\Feminino\de 30 a 34 anos,Demografia,Mortalidade,Feminino,de 30 a 34 anos,NA
+3287,\Demografia\Mortalidade\Feminino\de 35 a 39 anos,Demografia,Mortalidade,Feminino,de 35 a 39 anos,NA
+3293,\Demografia\Mortalidade\Feminino\de 40 a 44 anos,Demografia,Mortalidade,Feminino,de 40 a 44 anos,NA
+3299,\Demografia\Mortalidade\Feminino\de 45 a 49 anos,Demografia,Mortalidade,Feminino,de 45 a 49 anos,NA
+3305,\Demografia\Mortalidade\Feminino\de 50 a 54 anos,Demografia,Mortalidade,Feminino,de 50 a 54 anos,NA
+3311,\Demografia\Mortalidade\Feminino\de 55 a 59 anos,Demografia,Mortalidade,Feminino,de 55 a 59 anos,NA
+3317,\Demografia\Mortalidade\Feminino\de 60 a 64 anos,Demografia,Mortalidade,Feminino,de 60 a 64 anos,NA
+3323,\Demografia\Mortalidade\Feminino\de 65 a 69 anos,Demografia,Mortalidade,Feminino,de 65 a 69 anos,NA
+3329,\Demografia\Mortalidade\Feminino\de 70 a 74 anos,Demografia,Mortalidade,Feminino,de 70 a 74 anos,NA
+3335,\Demografia\Mortalidade\Feminino\de 75 a 79 anos,Demografia,Mortalidade,Feminino,de 75 a 79 anos,NA
+3341,\Demografia\Mortalidade\Feminino\de 80 anos e mais,Demografia,Mortalidade,Feminino,de 80 anos e mais,NA
+3237,\Demografia\Mortalidade\Masculino\< 01 ano,Demografia,Mortalidade,Masculino,< 01 ano,NA
+3241,\Demografia\Mortalidade\Masculino\Total,Demografia,Mortalidade,Masculino,Total,NA
+3247,\Demografia\Mortalidade\Masculino\de 01 a 04 anos,Demografia,Mortalidade,Masculino,de 01 a 04 anos,NA
+3253,\Demografia\Mortalidade\Masculino\de 05 a 09 anos,Demografia,Mortalidade,Masculino,de 05 a 09 anos,NA
+3259,\Demografia\Mortalidade\Masculino\de 10 a 14 anos,Demografia,Mortalidade,Masculino,de 10 a 14 anos,NA
+3265,\Demografia\Mortalidade\Masculino\de 15 a 19 anos,Demografia,Mortalidade,Masculino,de 15 a 19 anos,NA
+3271,\Demografia\Mortalidade\Masculino\de 20 a 24 anos,Demografia,Mortalidade,Masculino,de 20 a 24 anos,NA
+3277,\Demografia\Mortalidade\Masculino\de 25 a 29 anos,Demografia,Mortalidade,Masculino,de 25 a 29 anos,NA
+3283,\Demografia\Mortalidade\Masculino\de 30 a 34 anos,Demografia,Mortalidade,Masculino,de 30 a 34 anos,NA
+3289,\Demografia\Mortalidade\Masculino\de 35 a 39 anos,Demografia,Mortalidade,Masculino,de 35 a 39 anos,NA
+3295,\Demografia\Mortalidade\Masculino\de 40 a 44 anos,Demografia,Mortalidade,Masculino,de 40 a 44 anos,NA
+3301,\Demografia\Mortalidade\Masculino\de 45 a 49 anos,Demografia,Mortalidade,Masculino,de 45 a 49 anos,NA
+3307,\Demografia\Mortalidade\Masculino\de 50 a 54 anos,Demografia,Mortalidade,Masculino,de 50 a 54 anos,NA
+3313,\Demografia\Mortalidade\Masculino\de 55 a 59 anos,Demografia,Mortalidade,Masculino,de 55 a 59 anos,NA
+3319,\Demografia\Mortalidade\Masculino\de 60 a 64 anos,Demografia,Mortalidade,Masculino,de 60 a 64 anos,NA
+3325,\Demografia\Mortalidade\Masculino\de 65 a 69 anos,Demografia,Mortalidade,Masculino,de 65 a 69 anos,NA
+3331,\Demografia\Mortalidade\Masculino\de 70 a 74 anos,Demografia,Mortalidade,Masculino,de 70 a 74 anos,NA
+3337,\Demografia\Mortalidade\Masculino\de 75 a 79 anos,Demografia,Mortalidade,Masculino,de 75 a 79 anos,NA
+3343,\Demografia\Mortalidade\Masculino\de 80 anos e mais,Demografia,Mortalidade,Masculino,de 80 anos e mais,NA
+2220,\Demografia\Mortalidade infantil\Coeficiente de mortalidade infantil,Demografia,Mortalidade infantil,Coeficiente de mortalidade infantil,NA,NA
+4967,\Demografia\Mortalidade materna\Não especificada,Demografia,Mortalidade materna,Não especificada,NA,NA
+4965,\Demografia\Mortalidade materna\Obstétrica direta,Demografia,Mortalidade materna,Obstétrica direta,NA,NA
+4966,\Demografia\Mortalidade materna\Obstétrica indireta,Demografia,Mortalidade materna,Obstétrica indireta,NA,NA
+4964,\Demografia\Mortalidade materna\Taxa de mortalidade materna,Demografia,Mortalidade materna,Taxa de mortalidade materna,NA,NA
+4998,\Demografia\Mortalidade materna\Total,Demografia,Mortalidade materna,Total,NA,NA
+706,\Demografia\Nascidos vivos\Total,Demografia,Nascidos vivos,Total,NA,NA
+3349,\Demografia\Nascidos vivos\com menos de 2500 gramas,Demografia,Nascidos vivos,com menos de 2500 gramas,NA,NA
+4267,\Demografia\População\Censos demográficos\Rural,Demografia,População,Censos demográficos,Rural,NA
+4269,\Demografia\População\Censos demográficos\Urbana,Demografia,População,Censos demográficos,Urbana,NA
+4271,\Demografia\População\Censos demográficos\Total,Demografia,População,Censos demográficos,Total,NA
+4283,\Demografia\População\Censos demográficos\Faixa etária\de 00 a 04 anos,Demografia,População,Censos demográficos,Faixa etária,de 00 a 04 anos
+4285,\Demografia\População\Censos demográficos\Faixa etária\de 05 a 09 anos,Demografia,População,Censos demográficos,Faixa etária,de 05 a 09 anos
+4287,\Demografia\População\Censos demográficos\Faixa etária\de 10 a 14 anos,Demografia,População,Censos demográficos,Faixa etária,de 10 a 14 anos
+4289,\Demografia\População\Censos demográficos\Faixa etária\de 15 a 19 anos,Demografia,População,Censos demográficos,Faixa etária,de 15 a 19 anos
+4291,\Demografia\População\Censos demográficos\Faixa etária\de 20 a 24 anos,Demografia,População,Censos demográficos,Faixa etária,de 20 a 24 anos
+4293,\Demografia\População\Censos demográficos\Faixa etária\de 25 a 29 anos,Demografia,População,Censos demográficos,Faixa etária,de 25 a 29 anos
+4295,\Demografia\População\Censos demográficos\Faixa etária\de 30 a 34 anos,Demografia,População,Censos demográficos,Faixa etária,de 30 a 34 anos
+4297,\Demografia\População\Censos demográficos\Faixa etária\de 35 a 39 anos,Demografia,População,Censos demográficos,Faixa etária,de 35 a 39 anos
+4299,\Demografia\População\Censos demográficos\Faixa etária\de 40 a 44 anos,Demografia,População,Censos demográficos,Faixa etária,de 40 a 44 anos
+4301,\Demografia\População\Censos demográficos\Faixa etária\de 45 a 49 anos,Demografia,População,Censos demográficos,Faixa etária,de 45 a 49 anos
+4303,\Demografia\População\Censos demográficos\Faixa etária\de 50 a 54 anos,Demografia,População,Censos demográficos,Faixa etária,de 50 a 54 anos
+4305,\Demografia\População\Censos demográficos\Faixa etária\de 55 a 59 anos,Demografia,População,Censos demográficos,Faixa etária,de 55 a 59 anos
+4307,\Demografia\População\Censos demográficos\Faixa etária\de 60 a 64 anos,Demografia,População,Censos demográficos,Faixa etária,de 60 a 64 anos
+4309,\Demografia\População\Censos demográficos\Faixa etária\de 65 a 69 anos,Demografia,População,Censos demográficos,Faixa etária,de 65 a 69 anos
+4311,\Demografia\População\Censos demográficos\Faixa etária\de 70 a 74 anos,Demografia,População,Censos demográficos,Faixa etária,de 70 a 74 anos
+4313,\Demografia\População\Censos demográficos\Faixa etária\de 75 a 79 anos,Demografia,População,Censos demográficos,Faixa etária,de 75 a 79 anos
+4315,\Demografia\População\Censos demográficos\Faixa etária\de 80 anos e mais,Demografia,População,Censos demográficos,Faixa etária,de 80 anos e mais
+4317,\Demografia\População\Censos demográficos\Homens\de 00 a 04 anos,Demografia,População,Censos demográficos,Homens,de 00 a 04 anos
+4319,\Demografia\População\Censos demográficos\Homens\de 05 a 09 anos,Demografia,População,Censos demográficos,Homens,de 05 a 09 anos
+4321,\Demografia\População\Censos demográficos\Homens\de 10 a 14 anos,Demografia,População,Censos demográficos,Homens,de 10 a 14 anos
+4323,\Demografia\População\Censos demográficos\Homens\de 15 a 19 anos,Demografia,População,Censos demográficos,Homens,de 15 a 19 anos
+4325,\Demografia\População\Censos demográficos\Homens\de 20 a 24 anos,Demografia,População,Censos demográficos,Homens,de 20 a 24 anos
+4327,\Demografia\População\Censos demográficos\Homens\de 25 a 29 anos,Demografia,População,Censos demográficos,Homens,de 25 a 29 anos
+4329,\Demografia\População\Censos demográficos\Homens\de 30 a 34 anos,Demografia,População,Censos demográficos,Homens,de 30 a 34 anos
+4331,\Demografia\População\Censos demográficos\Homens\de 35 a 39 anos,Demografia,População,Censos demográficos,Homens,de 35 a 39 anos
+4333,\Demografia\População\Censos demográficos\Homens\de 40 a 44 anos,Demografia,População,Censos demográficos,Homens,de 40 a 44 anos
+4335,\Demografia\População\Censos demográficos\Homens\de 45 a 49 anos,Demografia,População,Censos demográficos,Homens,de 45 a 49 anos
+4337,\Demografia\População\Censos demográficos\Homens\de 50 a 54 anos,Demografia,População,Censos demográficos,Homens,de 50 a 54 anos
+4339,\Demografia\População\Censos demográficos\Homens\de 55 a 59 anos,Demografia,População,Censos demográficos,Homens,de 55 a 59 anos
+4341,\Demografia\População\Censos demográficos\Homens\de 60 a 64 anos,Demografia,População,Censos demográficos,Homens,de 60 a 64 anos
+4343,\Demografia\População\Censos demográficos\Homens\de 65 a 69 anos,Demografia,População,Censos demográficos,Homens,de 65 a 69 anos
+4345,\Demografia\População\Censos demográficos\Homens\de 70 a 74 anos,Demografia,População,Censos demográficos,Homens,de 70 a 74 anos
+4347,\Demografia\População\Censos demográficos\Homens\de 75 a 79 anos,Demografia,População,Censos demográficos,Homens,de 75 a 79 anos
+4349,\Demografia\População\Censos demográficos\Homens\de 80 anos e mais,Demografia,População,Censos demográficos,Homens,de 80 anos e mais
+4351,\Demografia\População\Censos demográficos\Mulheres\de 00 a 04 anos,Demografia,População,Censos demográficos,Mulheres,de 00 a 04 anos
+4353,\Demografia\População\Censos demográficos\Mulheres\de 05 a 09 anos,Demografia,População,Censos demográficos,Mulheres,de 05 a 09 anos
+4355,\Demografia\População\Censos demográficos\Mulheres\de 10 a 14 anos,Demografia,População,Censos demográficos,Mulheres,de 10 a 14 anos
+4357,\Demografia\População\Censos demográficos\Mulheres\de 15 a 19 anos,Demografia,População,Censos demográficos,Mulheres,de 15 a 19 anos
+4359,\Demografia\População\Censos demográficos\Mulheres\de 20 a 24 anos,Demografia,População,Censos demográficos,Mulheres,de 20 a 24 anos
+4361,\Demografia\População\Censos demográficos\Mulheres\de 25 a 29 anos,Demografia,População,Censos demográficos,Mulheres,de 25 a 29 anos
+4363,\Demografia\População\Censos demográficos\Mulheres\de 30 a 34 anos,Demografia,População,Censos demográficos,Mulheres,de 30 a 34 anos
+4365,\Demografia\População\Censos demográficos\Mulheres\de 35 a 39 anos,Demografia,População,Censos demográficos,Mulheres,de 35 a 39 anos
+4367,\Demografia\População\Censos demográficos\Mulheres\de 40 a 44 anos,Demografia,População,Censos demográficos,Mulheres,de 40 a 44 anos
+4369,\Demografia\População\Censos demográficos\Mulheres\de 45 a 49 anos,Demografia,População,Censos demográficos,Mulheres,de 45 a 49 anos
+4371,\Demografia\População\Censos demográficos\Mulheres\de 50 a 54 anos,Demografia,População,Censos demográficos,Mulheres,de 50 a 54 anos
+4373,\Demografia\População\Censos demográficos\Mulheres\de 55 a 59 anos,Demografia,População,Censos demográficos,Mulheres,de 55 a 59 anos
+4375,\Demografia\População\Censos demográficos\Mulheres\de 60 a 64 anos,Demografia,População,Censos demográficos,Mulheres,de 60 a 64 anos
+4377,\Demografia\População\Censos demográficos\Mulheres\de 65 a 69 anos,Demografia,População,Censos demográficos,Mulheres,de 65 a 69 anos
+4379,\Demografia\População\Censos demográficos\Mulheres\de 70 a 74 anos,Demografia,População,Censos demográficos,Mulheres,de 70 a 74 anos
+4381,\Demografia\População\Censos demográficos\Mulheres\de 75 a 79 anos,Demografia,População,Censos demográficos,Mulheres,de 75 a 79 anos
+4383,\Demografia\População\Censos demográficos\Mulheres\de 80 anos e mais,Demografia,População,Censos demográficos,Mulheres,de 80 anos e mais
+4531,\Demografia\População\Censos demográficos\Faixa etária\idade ignorada,Demografia,População,Censos demográficos,Faixa etária,idade ignorada
+4533,\Demografia\População\Censos demográficos\Homens\idade ignorada,Demografia,População,Censos demográficos,Homens,idade ignorada
+4535,\Demografia\População\Censos demográficos\Mulheres\idade ignorada,Demografia,População,Censos demográficos,Mulheres,idade ignorada
+4537,\Demografia\População\Censos demográficos\Homens\Total,Demografia,População,Censos demográficos,Homens,Total
+4539,\Demografia\População\Censos demográficos\Mulheres\Total,Demografia,População,Censos demográficos,Mulheres,Total
+5213,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 00 a 04 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 00 a 04 anos
+5214,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 05 a 09 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 05 a 09 anos
+5215,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 10 a 14 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 10 a 14 anos
+5216,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 15 a 19 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 15 a 19 anos
+5217,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 20 a 24 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 20 a 24 anos
+5218,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 25 a 29 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 25 a 29 anos
+5219,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 30 a 34 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 30 a 34 anos
+5220,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 35 a 39 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 35 a 39 anos
+5221,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 40 a 44 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 40 a 44 anos
+5222,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 45 a 49 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 45 a 49 anos
+5223,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 50 a 54 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 50 a 54 anos
+5224,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 55 a 59 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 55 a 59 anos
+5225,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 60 a 64 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 60 a 64 anos
+5226,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 65 a 69 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 65 a 69 anos
+5227,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 70 a 74 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 70 a 74 anos
+5228,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 75 a 79 anos,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 75 a 79 anos
+5229,\Demografia\População\Estimativas populacionais - RIPSA\Faixa etária\de 80 anos e mais,Demografia,População,Estimativas populacionais - RIPSA,Faixa etária,de 80 anos e mais
+5230,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 00 a 04 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 00 a 04 anos
+5231,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 05 a 09 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 05 a 09 anos
+5232,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 10 a 14 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 10 a 14 anos
+5233,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 15 a 19 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 15 a 19 anos
+5234,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 20 a 24 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 20 a 24 anos
+5235,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 25 a 29 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 25 a 29 anos
+5236,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 30 a 34 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 30 a 34 anos
+5237,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 35 a 39 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 35 a 39 anos
+5238,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 40 a 44 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 40 a 44 anos
+5239,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 45 a 49 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 45 a 49 anos
+5240,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 50 a 54 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 50 a 54 anos
+5241,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 55 a 59 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 55 a 59 anos
+5242,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 60 a 64 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 60 a 64 anos
+5243,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 65 a 69 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 65 a 69 anos
+5244,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 70 a 74 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 70 a 74 anos
+5245,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 75 a 79 anos,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 75 a 79 anos
+5246,\Demografia\População\Estimativas populacionais - RIPSA\Homens\de 80 anos e mais,Demografia,População,Estimativas populacionais - RIPSA,Homens,de 80 anos e mais
+5247,\Demografia\População\Estimativas populacionais - RIPSA\Homens\Total,Demografia,População,Estimativas populacionais - RIPSA,Homens,Total
+5248,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 00 a 04 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 00 a 04 anos
+5249,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 05 a 09 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 05 a 09 anos
+5250,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 10 a 14 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 10 a 14 anos
+5251,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 15 a 19 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 15 a 19 anos
+5252,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 20 a 24 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 20 a 24 anos
+5253,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 25 a 29 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 25 a 29 anos
+5254,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 30 a 34 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 30 a 34 anos
+5255,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 35 a 39 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 35 a 39 anos
+5256,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 40 a 44 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 40 a 44 anos
+5257,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 45 a 49 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 45 a 49 anos
+5258,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 50 a 54 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 50 a 54 anos
+5259,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 55 a 59 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 55 a 59 anos
+5260,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 60 a 64 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 60 a 64 anos
+5261,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 65 a 69 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 65 a 69 anos
+5262,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 70 a 74 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 70 a 74 anos
+5263,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 75 a 79 anos,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 75 a 79 anos
+5264,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\de 80 anos e mais,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,de 80 anos e mais
+5265,\Demografia\População\Estimativas populacionais - RIPSA\Mulheres\Total,Demografia,População,Estimativas populacionais - RIPSA,Mulheres,Total
+5266,\Demografia\População\Estimativas populacionais - RIPSA\Total,Demografia,População,Estimativas populacionais - RIPSA,Total,NA
+708,\Demografia\Registro civil\Número de casamentos,Demografia,Registro civil,Número de casamentos,NA,NA
+710,\Demografia\Registro civil\Número de divórcios,Demografia,Registro civil,Número de divórcios,NA,NA
+3659,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Total,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Total
+3665,\Emprego\2010 a 2021\Número de estabelecimentos\Sem Vínculos Ativos,Emprego,2010 a 2021,Número de estabelecimentos,Sem Vínculos Ativos,NA
+3667,\Emprego\2010 a 2021\Número de estabelecimentos\Total,Emprego,2010 a 2021,Número de estabelecimentos,Total,NA
+3689,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T0 - Nenhum Empregado,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3707,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T3 - 10 a 19,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3709,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T4 - 20 a 49,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3711,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T5 - 50 a 99,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3713,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T6 - 100 a 249,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3715,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T7 - 250 a 499,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3717,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T8 - 500 a 999,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3853,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T1 - 01 a 04,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3855,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T2 - 05 a 09,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+3895,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T9 - 1000 ou mais,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+4007,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\J - Informação e comunicação,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4009,"\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\K - Ativ. financ., de seguros e serv. relacionados",Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4011,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\L - Atividades imobiliárias,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4013,"\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\M - Ativ. profissionais, científicas e técnicas",Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4015,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\N - Ativ. adm. e serviços complementares,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4017,"\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\O - Adm. pública, defesa e seguridade social",Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4019,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\P - Educação,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4021,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\Q - Saúde humana e serviços sociais,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4023,"\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\R - Artes, cultura, esporte e recreação",Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4025,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\S - Outras atividades de serviços,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4027,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\T - Serviços domésticos,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4029,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\U - Org. internac. e outras inst.extraterritoriais,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4031,"\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\A - Agricultura,Pecuária,Prod fl.,Pesca,Aqüicultura",Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4033,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\B - Indústrias extrativas,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4035,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\C - Indústrias de transformação,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4037,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\D - Eletricidade e Gás,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4039,"\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\E - Água,esgoto,ativ. gestão resíd.,descontaminação",Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4041,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\F - Construção,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4043,"\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\G - Comércio,reparação veíc. automotor e motocic.",Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4045,"\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\H - Transporte, armazenagem e correio",Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+4047,\Emprego\2010 a 2021\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\I - Alojamento e alimentação,Emprego,2010 a 2021,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+3671,\Emprego\2010 a 2021\Número de vínculos empregatícios\Não ativos,Emprego,2010 a 2021,Número de vínculos empregatícios,Não ativos,NA
+3687,\Emprego\2010 a 2021\Número de vínculos empregatícios\Total,Emprego,2010 a 2021,Número de vínculos empregatícios,Total,NA
+3857,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\de 10 a 14 anos,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+3859,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\de 15 a 17 anos,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+3861,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\de 18 a 24 anos,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+3863,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\de 25 a 29 anos,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+3865,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\de 30 a 39 anos,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+3867,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\de 40 a 49 anos,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+3869,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\de 50 a 64 anos,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+3871,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\de 65 anos ou mais,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+3873,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Analfabeto,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3875,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Até 5º Incompleto,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3877,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Com 5º Completo Fundamental,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3879,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\De 6º a 9º Fundamental,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3881,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Fundamental Completo,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3883,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Médio    Incompleto,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3885,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Médio Completo,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3887,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Superior    Incompleto,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3889,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Superior Completo,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+3891,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Sexo\Masculino,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Sexo
+3893,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Sexo\Feminino,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Sexo
+3897,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T1 - 01 a 04,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3899,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T2 - 05 a 09,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3901,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T3 - 10 a 19,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3903,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T4 - 20 a 49,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3905,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T5 - 50 a 99,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3907,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T6 - 100 a 249,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3909,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T7 - 250 a 499,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3911,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T8 - 500 a 999,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3913,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T9 - 1000 ou mais,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+3915,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C01 - Até 0,50",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3917,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C02 - 0,51 a 1,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3919,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C03 - 1,01 a 1,50",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3923,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C05 - 2,01 a 3,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3925,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C06 - 3,01 a 4,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3927,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C07 - 4,01 a 5,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3929,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C08 - 5,01 a 7,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3931,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C09 - 7,01 a 10,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3933,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C10 - 10,01 a 15,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3935,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C11 - 15,01 a 20,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3937,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C12 - mais de 20,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3939,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\não classificado,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+3963,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\J - Informação e comunicação,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3965,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\K - Ativ. financ., de seguros e serv. relacionados",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3967,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\L - Atividades imobiliárias,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3969,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\M - Ativ. profissionais, científicas e técnicas",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3971,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\N - Ativ. adm. e serviços complementares,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3973,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\O - Adm. pública, defesa e seguridade social",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3975,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\P - Educação,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3977,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\Q - Saúde humana e serviços sociais,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3979,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\R - Artes, cultura, esporte e recreação",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3981,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\S - Outras atividades de serviços,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3983,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\T - Serviços domésticos,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+3985,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\U - Org. internac. e outras inst.extraterritoriais,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4049,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\A - Agricultura,Pecuária,Prod fl.,Pesca,Aqüicultura",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4051,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\B - Indústrias extrativas,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4053,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\C - Indústrias de transformação,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4055,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\D - Eletricidade e Gás,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4057,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\E - Água,esgoto,ativ. gestão resíd.,descontaminação",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4059,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\F - Construção,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4061,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\G - Comércio,reparação veíc. automotor e motocic.",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4063,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\H - Transporte, armazenagem e correio",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4065,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\I - Alojamento e alimentação,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+4067,"\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C04 - 1,51 a 2,00",Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+4235,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Faixa etária\não classificado,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Faixa etária
+4237,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Total,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Total
+5899,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Mestrado,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+5900,\Emprego\2010 a 2021\Número de vínculos empregatícios\Ativos\Escolaridade\Doutorado,Emprego,2010 a 2021,Número de vínculos empregatícios,Ativos,Escolaridade
+5469,\Emprego\2022 em diante\Número de estabelecimentos\Sem Vínculos Ativos,Emprego,2022 em diante,Número de estabelecimentos,Sem Vínculos Ativos,NA
+5470,\Emprego\2022 em diante\Número de estabelecimentos\Total,Emprego,2022 em diante,Número de estabelecimentos,Total,NA
+5471,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Total,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Total
+5484,"\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\A - Agricultura, Pecuária, Prod fl., Pesca, Aqüicultura",Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5485,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\B - Indústrias Extrativas,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5486,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\C - Indústria de Transformação,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5487,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\D - Eletricidade e Gás,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5488,"\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\E - Água, esgoto, ativ. gestão de resíd., descontaminação",Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5489,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\F - Construção,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5490,"\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\G - Comércio, Reparação Veíc. Automotor e Motociclos",Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5491,"\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\H - Transporte, Armazenagem e Correio",Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5492,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\I - Alojamento e Alimentação,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5493,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\J - Informação e Comunicação,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5494,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\K - Ativ. Financ. de Seguros e Serv. Relacionados,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5495,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\L - Atividades Imobiárias,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5496,"\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\M - Ativ. Profissionais, Científicas e Técnicas",Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5497,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\N - Ativ. Adm. e Serviços Complementares,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5498,"\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\O - Adm. Pública, Defesa e Seguridade Social",Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5499,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\P - Educação,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5500,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\Q - Saúde Humana e Serviços Sociais,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5501,"\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\R - Artes, Cultura, Esporte e Recreação",Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5502,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\S - Outras Atividade de Serviços,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5503,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\T - Serviços Domésticos,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5504,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\CNAE 2.0 seção\U - Org. Internac. e outras Inst. Extraterritoriais,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,CNAE 2.0 seção
+5591,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T0 - Nenhum Empregado,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5592,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T1 - 01 a 04,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5593,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T2 - 05 a 09,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5594,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T3 - 10 a 19,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5595,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T4 - 20 a 49,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5596,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T5 - 50 a 99,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5597,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T6 - 100 a 249,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5598,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T7 - 250 a 499,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5599,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T8 - 500 a 999,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5600,\Emprego\2022 em diante\Número de estabelecimentos\Com vínculos ativos\Tamanho (qtd de empregados)\T9 - 1000 ou mais,Emprego,2022 em diante,Número de estabelecimentos,Com vínculos ativos,Tamanho (qtd de empregados)
+5481,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Total,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Total
+5482,\Emprego\2022 em diante\Número de vínculos empregatícios\Não Ativos,Emprego,2022 em diante,Número de vínculos empregatícios,Não Ativos,NA
+5483,\Emprego\2022 em diante\Número de vínculos empregatícios\Total,Emprego,2022 em diante,Número de vínculos empregatícios,Total,NA
+5601,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\A - Agricultura, Pecuária, Prod fl., Pesca, Aqüicultura",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5602,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\B - Indústrias Extrativas,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5603,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\C - Indústria de Transformação,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5604,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\D - Eletricidade e Gás,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5605,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\E - Água, esgoto, ativ. gestão de resíd., descontaminação",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5606,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\F - Construção,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5607,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\G - Comércio, Reparação Veíc. Automotor e Motociclos",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5608,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\H - Transporte, Armazenagem e Correio",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5609,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\I - Alojamento e Alimentação,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5610,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\J - Informação e Comunicação,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5611,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\K - Ativ. Financ. de Seguros e Serv. Relacionados,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5612,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\L - Atividades Imobiliárias,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5613,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\M - Ativ. Profissionais, Científicas e Técnicas",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5614,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\N - Ativ. Adm. e Serviços Complementares,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5615,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\O - Adm. Pública, Defesa e Seguridade Social",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5616,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\P - Educação,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5617,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\Q - Saúde Humana e Serviços Sociais,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5618,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\R - Artes, Cultura, Esporte e Recreação",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5619,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\S - Outras Atividade de Serviços,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5620,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\T - Serviços Domésticos,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5621,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\CNAE 2.0 seção\U - Org. Internac. e outras Inst. Extraterritoriais,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,CNAE 2.0 seção
+5622,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Analfabeto,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5623,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Até 5º Incompleto,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5629,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Com 5º Completo Fundamental,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5630,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\De 6º a 9º Fundamental,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5631,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Fundamental Completo,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5632,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Médio Incompleto,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5633,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Médio Completo,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5634,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Superior Incompleto,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5635,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Superior Completo,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5636,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\de 10 a 14 anos,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5637,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\de 15 a 17 anos,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5638,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\de 18 a 24 anos,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5639,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\de 25 a 29 anos,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5640,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\de 30 a 39 anos,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5641,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\de 40 a 49 anos,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5642,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\de 50 a 64 anos,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5643,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\de 65 anos e mais,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5644,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Faixa etária\não classificado,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Faixa etária
+5732,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C01 - Até 0,50",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5733,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C02 - 0,51 a 1,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5734,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C03 - 1,01 a 1,50",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5735,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C04 - 1,51 a 2,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5736,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C05 - 2,01 a 3,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5737,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C06 - 3,01 a 4,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5738,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C07 - 4,01 a 5,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5739,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C08 - 5,01 a 7,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5740,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C09 - 7,01 a 10,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5741,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C10 - 10,01 a 15,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5742,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C11 - 15,01 a 20,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5743,"\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\C12 - mais de 20,00",Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5744,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Remuneração média (em salários mínimos)\Não Classificado,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Remuneração média (em salários mínimos)
+5745,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Sexo\Feminino,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Sexo
+5746,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Sexo\Masculino,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Sexo
+5747,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T1 - 01 a 04,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5748,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T2 - 05 a 09,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5749,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T3 - 10 a 19,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5750,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T4 - 20 a 49,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5751,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T5 - 50 a 99,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5752,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T6 - 100 a 249,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5753,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T7 - 250 a 499,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5754,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T8 - 500 a 999,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5755,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Empregados por tamanho do estabelecimento\T9 - 1000 ou mais,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Empregados por tamanho do estabelecimento
+5896,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Mestrado,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+5897,\Emprego\2022 em diante\Número de vínculos empregatícios\Ativos\Escolaridade\Doutorado,Emprego,2022 em diante,Número de vínculos empregatícios,Ativos,Escolaridade
+4949,\Exportações\Total,Exportações,Total,NA,NA,NA
+879,\Finanças Públicas\Despesas realizadas\Correntes,Finanças Públicas,Despesas realizadas,Correntes,NA,NA
+880,\Finanças Públicas\Despesas realizadas\De capital,Finanças Públicas,Despesas realizadas,De capital,NA,NA
+4553,\Finanças Públicas\Receita corrente líquida,Finanças Públicas,Receita corrente líquida,NA,NA,NA
+4541,\Finanças Públicas\Receita tributária,Finanças Públicas,Receita tributária,NA,NA,NA
+875,\Finanças Públicas\Receitas arrecadadas\Correntes,Finanças Públicas,Receitas arrecadadas,Correntes,NA,NA
+876,\Finanças Públicas\Receitas arrecadadas\De capital,Finanças Públicas,Receitas arrecadadas,De capital,NA,NA
+2426,\Finanças Públicas\Tributos estaduais\Arrecadação total,Finanças Públicas,Tributos estaduais,Arrecadação total,NA,NA
+862,\Finanças Públicas\Tributos estaduais\ICMS,Finanças Públicas,Tributos estaduais,ICMS,NA,NA
+864,\Finanças Públicas\Tributos estaduais\IPVA,Finanças Públicas,Tributos estaduais,IPVA,NA,NA
+4607,\Finanças Públicas\Tributos estaduais\ITCD,Finanças Públicas,Tributos estaduais,ITCD,NA,NA
+4810,\Finanças Públicas\Tributos federais\Arrecadação da receita previdenciária p/ município\Recolhimento em GPS,Finanças Públicas,Tributos federais,Arrecadação da receita previdenciária p/ município,Recolhimento em GPS,NA
+4811,\Finanças Públicas\Tributos federais\Arrecadação da receita previdenciária p/ município\Recolhimento em DARF,Finanças Públicas,Tributos federais,Arrecadação da receita previdenciária p/ município,Recolhimento em DARF,NA
+4807,\Finanças Públicas\Tributos federais\Arrecadação de microempreendedor individual (MEI)\ICMS - Simples Nacional,Finanças Públicas,Tributos federais,Arrecadação de microempreendedor individual (MEI),ICMS - Simples Nacional,NA
+4808,\Finanças Públicas\Tributos federais\Arrecadação de microempreendedor individual (MEI)\ISS - Simples Nacional,Finanças Públicas,Tributos federais,Arrecadação de microempreendedor individual (MEI),ISS - Simples Nacional,NA
+4809,\Finanças Públicas\Tributos federais\Arrecadação de microempreendedor individual (MEI)\INSS - Simples Nacional,Finanças Públicas,Tributos federais,Arrecadação de microempreendedor individual (MEI),INSS - Simples Nacional,NA
+4790,\Finanças Públicas\Tributos federais\Arrecadação do Imposto Territorial Rural (ITR),Finanças Públicas,Tributos federais,Arrecadação do Imposto Territorial Rural (ITR),NA,NA
+4789,\Finanças Públicas\Tributos federais\Arrecadação do imposto de renda por município\Quantidade de contribuintes,Finanças Públicas,Tributos federais,Arrecadação do imposto de renda por município,Quantidade de contribuintes,NA
+4806,\Finanças Públicas\Tributos federais\Arrecadação do imposto de renda por município\Arrecadação,Finanças Públicas,Tributos federais,Arrecadação do imposto de renda por município,Arrecadação,NA
+1952,\Finanças Públicas\Tributos federais\IPI,Finanças Públicas,Tributos federais,IPI,NA,NA
+1953,\Finanças Públicas\Tributos federais\IRPJ,Finanças Públicas,Tributos federais,IRPJ,NA,NA
+4803,\Finanças Públicas\Tributos federais\Receitas administradas pela RFB\Recolhimento em DARF,Finanças Públicas,Tributos federais,Receitas administradas pela RFB,Recolhimento em DARF,NA
+4804,\Finanças Públicas\Tributos federais\Receitas administradas pela RFB\Recolhimento em GPS,Finanças Públicas,Tributos federais,Receitas administradas pela RFB,Recolhimento em GPS,NA
+866,\Finanças Públicas\Tributos municipais\IPTU,Finanças Públicas,Tributos municipais,IPTU,NA,NA
+868,\Finanças Públicas\Tributos municipais\ISSQN,Finanças Públicas,Tributos municipais,ISSQN,NA,NA
+867,\Finanças Públicas\Tributos municipais\ITBI,Finanças Públicas,Tributos municipais,ITBI,NA,NA
+5208,\Inovação\Emprego\Pessoal ocupado técnico-científico,Inovação,Emprego,Pessoal ocupado técnico-científico,NA,NA
+5889,\Inovação\Estabelecimentos\Intensidade tecnológica\Alta,Inovação,Estabelecimentos,Intensidade tecnológica,Alta,NA
+5890,\Inovação\Estabelecimentos\Intensidade tecnológica\Média-alta,Inovação,Estabelecimentos,Intensidade tecnológica,Média-alta,NA
+5891,\Inovação\Estabelecimentos\Intensidade tecnológica\Média,Inovação,Estabelecimentos,Intensidade tecnológica,Média,NA
+5892,\Inovação\Estabelecimentos\Intensidade tecnológica\Média-baixa,Inovação,Estabelecimentos,Intensidade tecnológica,Média-baixa,NA
+5893,\Inovação\Estabelecimentos\Intensidade tecnológica\Baixa,Inovação,Estabelecimentos,Intensidade tecnológica,Baixa,NA
+5895,\Inovação\Estabelecimentos\Intensidade tecnológica\Não classificado,Inovação,Estabelecimentos,Intensidade tecnológica,Não classificado,NA
+5111,\Instituições Financeiras\Agências\Banco do Brasil,Instituições Financeiras,Agências,Banco do Brasil,NA,NA
+5110,\Instituições Financeiras\Agências\Banrisul,Instituições Financeiras,Agências,Banrisul,NA,NA
+886,\Instituições Financeiras\Agências\Caixa Econômica Federal,Instituições Financeiras,Agências,Caixa Econômica Federal,NA,NA
+5112,\Instituições Financeiras\Agências\Outros,Instituições Financeiras,Agências,Outros,NA,NA
+884,\Instituições Financeiras\Agências\Total,Instituições Financeiras,Agências,Total,NA,NA
+4815,\Instituições Financeiras\Ativo\Aplicações interfinanceiras de liquidez,Instituições Financeiras,Ativo,Aplicações interfinanceiras de liquidez,NA,NA
+4819,\Instituições Financeiras\Ativo\Arrendamento mercantil,Instituições Financeiras,Ativo,Arrendamento mercantil,NA,NA
+4814,\Instituições Financeiras\Ativo\Disponibilidades,Instituições Financeiras,Ativo,Disponibilidades,NA,NA
+4818,\Instituições Financeiras\Ativo\Operações de crédito,Instituições Financeiras,Ativo,Operações de crédito,NA,NA
+4820,\Instituições Financeiras\Ativo\Outros valores e bens,Instituições Financeiras,Ativo,Outros valores e bens,NA,NA
+4821,\Instituições Financeiras\Ativo\Permanente,Instituições Financeiras,Ativo,Permanente,NA,NA
+4817,\Instituições Financeiras\Ativo\Relações Interfinanceiras e interdependências,Instituições Financeiras,Ativo,Relações Interfinanceiras e interdependências,NA,NA
+4816,\Instituições Financeiras\Ativo\Títulos e valores mobil./instr. financ. derivativo,Instituições Financeiras,Ativo,Títulos e valores mobil./instr. financ. derivativo,NA,NA
+4834,\Instituições Financeiras\Passivo\Cheques administrativos e outras obrigações,Instituições Financeiras,Passivo,Cheques administrativos e outras obrigações,NA,NA
+4824,\Instituições Financeiras\Passivo\Depósitos de poupança,Instituições Financeiras,Passivo,Depósitos de poupança,NA,NA
+4826,\Instituições Financeiras\Passivo\Depósitos interfinanceiros\Total,Instituições Financeiras,Passivo,Depósitos interfinanceiros,Total,NA
+4827,\Instituições Financeiras\Passivo\Depósitos interfinanceiros\Depósitos interfinanceiros,Instituições Financeiras,Passivo,Depósitos interfinanceiros,Depósitos interfinanceiros,NA
+4828,\Instituições Financeiras\Passivo\Depósitos interfinanceiros\Depósitos à prazo,Instituições Financeiras,Passivo,Depósitos interfinanceiros,Depósitos à prazo,NA
+4829,\Instituições Financeiras\Passivo\Depósitos interfinanceiros\Captações no mercado aberto,Instituições Financeiras,Passivo,Depósitos interfinanceiros,Captações no mercado aberto,NA
+4823,\Instituições Financeiras\Passivo\Depósitos à vista,Instituições Financeiras,Passivo,Depósitos à vista,NA,NA
+4832,\Instituições Financeiras\Passivo\Instrumentos financeiros derivativos,Instituições Financeiras,Passivo,Instrumentos financeiros derivativos,NA,NA
+4831,\Instituições Financeiras\Passivo\Obrigações por empréstimos e repasses,Instituições Financeiras,Passivo,Obrigações por empréstimos e repasses,NA,NA
+4833,\Instituições Financeiras\Passivo\Obrigações por recebimentos,Instituições Financeiras,Passivo,Obrigações por recebimentos,NA,NA
+4830,\Instituições Financeiras\Passivo\Relações interfinanceiras e interdependências,Instituições Financeiras,Passivo,Relações interfinanceiras e interdependências,NA,NA
